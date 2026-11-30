@@ -28,8 +28,8 @@ exploring.addEventListener("click", function(){
     uptadeNavigation(exploring, "03");
 
     title1.textContent="OFF THE GRID";
-    title2.textContent="San Agustín, Colombia";
-    desc1.textContent="“Walking is a man's best medicine.” — Hippocrates";
+    title2.textContent="San Agustin, Colombia";
+    desc1.textContent="Walking is a man's best medicine. - Hippocrates";
 });
 
 let musical = document.querySelector(".musical");
@@ -40,7 +40,7 @@ musical.addEventListener("click", function(){
 
     title1.textContent="MUSIC OF TIMES";
     title2.textContent="Whimsical Sounds from the Mountains";
-    desc1.textContent="“Walking is a man's best medicine.” — Hippocrates";
+    desc1.textContent="Walking is a man's best medicine. Hippocrates";
 });
 
 let trending=document.querySelector(".trending");
