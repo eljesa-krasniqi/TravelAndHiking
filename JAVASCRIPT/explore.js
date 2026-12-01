@@ -2,12 +2,13 @@ let photo = document.getElementById("photo1");
 
 let offGrid = document.querySelector(".off-grid");
 offGrid.addEventListener("click", function(){
-    photo.src="../imazhe/wp6506297-mountain-lake-ultra-hd-wallpapers.jpg"
+    photo.src="../imazhe/wp6506297-mountain-lake-ultra-hd-wallpapers.jpg";
 
     uptadeNavigation(offGrid, "01");
 
     title1.textContent="TO ENDURE OR";
     title2.textContent="TO EXPLORE";
+    desc1.textContent="Tuning in to the sounds of the world";
 });
 
 let features = document.querySelector(".features");
@@ -34,18 +35,18 @@ exploring.addEventListener("click", function(){
 
 let musical = document.querySelector(".musical");
 musical.addEventListener("click", function(){
-    photo.src="../imazhe/wp4291604.jpg"
+    photo.src="../imazhe/wp4291604.jpg";
 
     uptadeNavigation(musical, "04");
 
     title1.textContent="MUSIC OF TIMES";
     title2.textContent="Whimsical Sounds from the Mountains";
-    desc1.textContent="“Walking is a man's best medicine.” — Hippocrates";
+    desc1.textContent="Listening to the ancient rhythms echoing across high mountain valleys.";
 });
 
-let trending=document.querySelector(".trending");
+let trending = document.querySelector(".trending");
 trending.addEventListener("click", function(){
-    photo.src="../imazhe/wp9384871.jpg"
+    photo.src="../imazhe/wp9384871.jpg";
 
     uptadeNavigation(trending, "05");
 
@@ -55,11 +56,11 @@ trending.addEventListener("click", function(){
 });
 
 
-let pageNumber=document.getElementById("page-number");
-let slideOptions=document.querySelectorAll(".slide-option");
+let pageNumber = document.getElementById("page-number");
+let slideOptions = document.querySelectorAll(".slide-option");
 
 function uptadeNavigation(selectedOption, number){
-    pageNumber.textContent=number+ " / 05";
+    pageNumber.textContent = number + " / 05";
 
     slideOptions.forEach(function(option) {
         option.classList.remove("active");

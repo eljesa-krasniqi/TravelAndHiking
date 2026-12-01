@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,25 +12,29 @@
         <div class="menu">
 
             <div class="china">
-                <img id="photo1" src="../imazhe/wp6506297-mountain-lake-ultra-hd-wallpapers.jpg" alt="backgroun">
-            </div>
-            <div class="text1">
-                <p class="t1">DIGS & DISCOVERIES</p>
-                <p> > </p>
-                <p class="t11">NOVEMBER/DECEMBER 2026</p>
-            </div>
-            <div class="text2">
-                <p id="main-title1" class="t22">TO ENDURE OR</p>
-                <p id="main-title2"class="t222">TO EXPLORE</p>
-            </div>
-            <div class="text3">
-                <p id="main-description" class="t33">Tuning in to the sounds of the world</p>
+                <img id="photo1" src="../imazhe/wp6506297-mountain-lake-ultra-hd-wallpapers.jpg" alt="Mountain lake background">
             </div>
 
-            <div class="slide-navigations">
+            <div class="text1">
+                <p class="t1">DIGS &amp; DISCOVERIES</p>
+                <p>&gt;</p>
+                <p class="t11">NOVEMBER/DECEMBER 2026</p>
+            </div>
+
+            <div class="text2">
+                <p id="main-title1">TO ENDURE OR</p>
+                <p id="main-title2">TO EXPLORE</p>
+            </div>
+
+            <div class="text3">
+                <p id="main-description">Tuning in to the sounds of the world</p>
+            </div>
+
+            <nav class="slide-navigations">
                 <div class="number">
                     <p id="page-number">01 / 05</p>
                 </div>
+
                 <div class="permbajtja">
                     <div class="off-grid slide-option active" data-slide="0">
                         <p>OFF THE GRID</p>
@@ -50,7 +53,7 @@
 
                     <div class="musical slide-option" data-slide="3">
                         <p>MUSIC OF TIMES</p>
-                        <p>Whimsical Sounds from <br> the Mountains</p>
+                        <p>Whimsical Sounds from <br>the Mountains</p>
                     </div>
 
                     <div class="trending slide-option" data-slide="4">
@@ -58,24 +61,116 @@
                         <p>Secrets of the <br>Seven Wonders</p>
                     </div>
                 </div>
-            </div>
+            </nav>
 
         </div>
     </header>
 
     <main class="body">
-        <div class="newspage">
+        <section class="newspage">
             <h2>LATEST NEWS</h2>
-            <div class="hiking">
-                <img src="../imazhe/2-mountain-climber-traversing-glacier-suzanne-stroeer.jpg" alt="danger">
+
+            <article class="news-item">
+                <div class="hiking">
+                    <img src="../imazhe/2-mountain-climber-traversing-glacier-suzanne-stroeer.jpg" alt="Mountain climber traversing a glacier">
+                </div>
+
+                <div class="hikingnews">
+                    <span class="news-tag">RESCUE &amp; SAFETY</span>
+                    <h3>A Peaceful Hike Turned Dire</h3>
+                    <p>A teenage hiker is sharing his gratitude publicly after he and a friend were rescued from harsh mountain conditions after running out of supplies.</p>
+                    <div class="news-meta">
+                        <time datetime="2026-11-12">12/11/2026</time>
+                        <a href="#" class="read-story" data-story="hike">Read story &rarr;</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="news-item">
+                <div class="hiking">
+                    <img src="../imazhe/wp8982698-4k-mountain-wallpapers.jpg" alt="Ancient mountain ridges and fortresses">
+                </div>
+
+                <div class="hikingnews">
+                    <span class="news-tag">FEATURES</span>
+                    <h3>Kingdom of Fortresses</h3>
+                    <p>High above steep valleys, ancient stone walls reveal how mountain communities organized defense and trade centuries ago.</p>
+                    <div class="news-meta">
+                        <time datetime="2026-11-18">18/11/2026</time>
+                        <a href="#" class="read-story" data-story="fortresses">Read story &rarr;</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="news-item">
+                <div class="hiking">
+                    <img src="../imazhe/wp4291604.jpg" alt="Mountain landscape and soundscapes">
+                </div>
+
+                <div class="hikingnews">
+                    <span class="news-tag">MUSIC OF TIMES</span>
+                    <h3>Whimsical Sounds from the Mountains</h3>
+                    <p>Early morning in the high peaks brings a distinct acoustic stillness broken only by wind through pine needles and rushing meltwater.</p>
+                    <div class="news-meta">
+                        <time datetime="2026-11-25">25/11/2026</time>
+                        <a href="#" class="read-story" data-story="sounds">Read story &rarr;</a>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="trips-carousel-section">
+            <div class="trips-header">
+                <a href="#" class="browse-trips-link">BROWSE ALL HIKING TRIPS</a>
             </div>
-            <div class="hikingnews">
-                <p>A teenage hiker is sharing his gratitude publicly after he and a friend were rescued from some pretty dire circumstances. Learn how the teens were rescued from a mountain after running out of their supplies and surviving the harsh conditions. A Peaceful Hike Turned Dire It is my firm belief that no one goes out [...]</p>
-                <p>12/11/2026</p>
+
+            <div class="carousel-wrapper">
+                <button type="button" class="carousel-btn prev-btn" aria-label="Previous trips">&lt;</button>
+
+                <div class="carousel-track" id="tripsTrack">
+                    <div class="trip-card">
+                        <img src="../imazhe/misty-mountains-sun-rays-of-seiser-alm-1680x2115.webp" alt="United Kingdom">
+                        <span class="trip-label">Italy</span>
+                    </div>
+                    <div class="trip-card">
+                        <img src="../imazhe/wp6506297-mountain-lake-ultra-hd-wallpapers.jpg" alt="Alps">
+                        <span class="trip-label">Alps</span>
+                    </div>
+                    <div class="trip-card">
+                        <img src="../imazhe/newzeland.jpg" alt="New Zealand">
+                        <span class="trip-label">New Zealand</span>
+                    </div>
+                    <div class="trip-card">
+                        <img src="../imazhe/patagonia.jpg" alt="Patagonia">
+                        <span class="trip-label">Patagonia</span>
+                    </div>
+                    <div class="trip-card">
+                        <img src="../imazhe/himalayas-machapuchare-mountain-2048x1362.jpg.webp" alt="Himalayas">
+                        <span class="trip-label">Himalayas</span>
+                    </div>
+                    <div class="trip-card">
+                        <img src="../imazhe/kilimanjaro.jpg" alt="Dolomites">
+                        <span class="trip-label">Kilimanjaro</span>
+                    </div>
+                </div>
+
+                <button type="button" class="carousel-btn next-btn" aria-label="Next trips">&gt;</button>
             </div>
-        </div>
+        </section>
     </main>
 
-<script src="../JAVACRIPT/explore.js"></script>
+    <div id="story-modal" class="story-modal" aria-hidden="true">
+        <div class="story-modal-box">
+            <button type="button" class="story-close" aria-label="Close story">&times;</button>
+            <span id="modal-tag" class="news-tag"></span>
+            <h2 id="modal-title"></h2>
+            <p id="modal-date" class="modal-date"></p>
+            <div id="modal-body" class="modal-body"></div>
+        </div>
+    </div>
+ 
+ <section id="destination-details" class="destination-details-section" style="display: none;"></section>
+
+    <script src="../JAVASCRIPT/explore.js"></script>
 </body>
 </html>
