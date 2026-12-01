@@ -1,3 +1,143 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    outline: none;
+}
+
+*:focus,
+*:focus-visible,
+*:active {
+    outline: none;
+    box-shadow: none;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+.exp-navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1100;
+    height: 72px;
+    padding: 0 40px;
+    background-color: #090b09;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.exp-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.exp-logo img {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    display: block;
+}
+
+.exp-nav-right {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.exp-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.exp-nav-links a {
+    text-decoration: none;
+    color: #e5e7eb;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.2s ease;
+}
+
+.exp-nav-links a:hover,
+.exp-nav-links a.is-active {
+    color: #79e373;
+}
+
+.exp-nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.exp-btn-contact {
+    background-color: #79e373;
+    color: #0d2818;
+    text-decoration: none;
+    padding: 9px 18px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: background-color 0.2s ease;
+}
+
+.exp-btn-contact:hover {
+    background-color: #64d15e;
+}
+
+.exp-btn-login {
+    text-decoration: none;
+    color: #ffffff;
+    padding: 9px 16px;
+    border-radius: 999px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.exp-btn-login:hover {
+    background-color: #ffffff;
+    color: #090b09;
+}
+
+@media (max-width: 860px) {
+    .exp-navbar {
+        padding: 0 20px;
+        gap: 12px;
+    }
+
+    .exp-nav-right {
+        gap: 16px;
+    }
+
+    .exp-nav-links {
+        gap: 14px;
+    }
+
+    .exp-nav-links a {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 640px) {
+    .exp-nav-links {
+        display: none;
+    }
+}
+
 .china {
     width: 100%;
     height: 650px;
