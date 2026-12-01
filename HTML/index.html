@@ -3,72 +3,93 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Edge — Plan Your Next Adventure</title>
     <link rel="stylesheet" href="../CSS/style.css">
 </head>
 <body>
 
     <header class="h">
-        <nav class="menu">
-            <div class="logo">
-                <img src="../imazhe/download (1).png" alt="logoo">
-                <h2>Go Leaf</h2>
+        <nav class="menu" id="navbar">
+            <div class="menu-links">
+                <a href="explore.html">Explore</a>
+                <a href="#saved">Saved</a>
+                <a href="#shop">Shop</a>
             </div>
-            <div class="nav">
-                <div class="menu-links">
-                    <a href="explore.html">Explore</a>
-                    <a href="#saved">Saved</a>
-                    <a href="#shop">Shop</a>
-                </div>
-                <div class="actions">
-                    <a href="#app" class="btn-app">Get the app</a>
-                    <a href="login.html" class="btn-login">Log in</a>
-                </div>
+
+            <a href="index.html" class="logo">
+                <img src="../imazhe/download (1).png" alt="Go Leaf logo">
+                <h2>Edge</h2>
+            </a>
+
+            <div class="actions">
+                <a href="contact.html" class="btn-app">Contact</a>
+                <a href="login.html" class="btn-login">Log in</a>
             </div>
         </nav>
-        
+
         <div class="permbajtja">
             <div class="imazhi">
-                <img src="../imazhe/lead_h.jpg" alt="foto">
+                <img src="../imazhe/907891-download-wallpaper-3840x2160-mountain-peak-tourists-trekking-nature-4k-uhd-169-hd-background.jpg" alt="Mountain peak trekking view">
                 <div class="imazhi-tekst">
+                    <span class="hero-badge">- Your Journey Starts Now -</span>
                     <h1>Plan your next adventure</h1>
-                    <p>Start anytime.</p>
+                    <p>Start anytime. Explore curated hiking routes, offline GPS maps, and local favorites across Kosovo and beyond.</p>
+
+                    <div class="hero-stats">
+                        <span>&#9733; 4.8 Community Rating</span>
+                        <span>&middot;</span>
+                        <span>Offline GPS Navigation</span>
+                        <span>&middot;</span>
+                        <span>Free Trail Guides</span>
+                    </div>
                 </div>
             </div>
         </div>
     </header>
 
+    <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+        <div class="cookie-content">
+            <p class="cookie-text">
+                We use cookies to improve your experience.
+                <a href="#" class="cookie-link">Read our cookie policy</a>
+            </p>
+
+            <div class="cookie-actions">
+                <button type="button" class="cookie-btn cookie-customize" id="cookieCustomize">Customize</button>
+                <button type="button" class="cookie-btn cookie-essential" id="cookieEssential">Essential Only</button>
+                <button type="button" class="cookie-btn cookie-accept" id="cookieAccept">Accept All</button>
+            </div>
+        </div>
+    </div>
+
     <section class="shenime" id="shenimet">
         <div class="kolona-majtas">
             <div class="titulli">
-                <p>SUMMER &</p>
+                <p>SUMMER &amp;</p>
                 <p>WINTER</p>
                 <p>SKI TRANSFERS</p>
                 <p>ACROSS THE ALPS</p>
             </div>
-            <br>
             <div class="titulli2">
                 <p>Travel seamlessly from Geneva</p>
-                <p>and beyond to leading Alpine resorts with Alpine Fleet,</p> 
-                <p>with both shared and privates services running</p>
-                <p>throughout both the winter ski season and</p> 
+                <p>and beyond to leading Alpine resorts with Alpine Fleet,</p>
+                <p>with both shared and private services running</p>
+                <p>throughout both the winter ski season and</p>
                 <p>the summer months.</p>
             </div>
-            <br>
             <div class="btn-container">
                 <a href="#" class="btn-book">Book Now</a>
             </div>
         </div>
+
         <div class="history" id="historyy">
             <p>Alpine Fleet is a leading ski transfer provider based in Geneva, connecting travellers from Geneva, <a href="#">Lyon</a>, <a href="#">Grenoble</a> and Chambéry airports to alpine resorts across the French and Swiss Alps. Our services are specifically designed for alpine travel, ensuring reliable access to high-altitude resorts throughout the winter season.</p>
-            
+
             <p>Alpine Fleet offers both <a href="#">shared</a> and private transfers to suit different travel needs. Our shared services start from £20pp (€23 per person) and run in line with peak flight times, while <a href="#">private transfers</a> provide a direct, door-to-door option. Real-time flight tracking, clear communication and confirmed pick-up times help ensure a smooth and predictable journey.</p>
-            
+
             <p>With transparent pricing, ski equipment included as standard and on-the-ground support at Geneva Airport, Alpine Fleet has built a strong reputation for dependable service. This is reflected in our <a href="#">Trustpilot</a> and <a href="#">Google reviews</a> ratings from more than 2,600 verified customer reviews.</p>
         </div>
     </section>
-    
-    <br><br>
 
     <section class="world-section">
         <div class="world-content">
@@ -76,10 +97,9 @@
                 <h2>AROUND THE WORLD</h2>
                 <span class="explore-label">EXPLORE</span>
                 <div class="location-cards">
-                    
                     <a href="#" class="card">
                         <div class="card-img">
-                            <img src="../imazhe/pasted-image-1793885806099.png" alt="indonesia"> 
+                            <img src="../imazhe/pasted-image-1793885806099.png" alt="Indonesia">
                         </div>
                         <span class="card-title">INDONESIA</span>
                         <span class="arrow">&#9658;</span>
@@ -87,7 +107,7 @@
 
                     <a href="#" class="card">
                         <div class="card-img">
-                            <img src="../imazhe/pasted-image-1793886018114.png" alt="egypt">
+                            <img src="../imazhe/pasted-image-1793886018114.png" alt="Egypt">
                         </div>
                         <span class="card-title">EGYPT</span>
                         <span class="arrow">&#9658;</span>
@@ -95,17 +115,17 @@
 
                     <a href="#" class="card">
                         <div class="card-img">
-                            <img src="../imazhe/pasted-image-1793886068676.png" alt="peru">
+                            <img src="../imazhe/pasted-image-1793886068676.png" alt="Peru">
                         </div>
                         <span class="card-title">PERU</span>
                         <span class="arrow">&#9658;</span>
                     </a>
-
                 </div>
                 <div class="more-btn-container">
                     <a href="#" class="btn-more">MORE LOCATIONS</a>
                 </div>
             </div>
+
             <div class="world-right">
                 <img src="../imazhe/pasted-image-1793882674961.png" alt="World Map" class="map-image">
             </div>
@@ -113,7 +133,6 @@
     </section>
 
     <section class="Through-Years">
-
         <div class="years-title">
             <h1 class="years-title1">THROUGH THE YEARS</h1>
             <p class="years-titleP">Explore decades of exciting discoveries, new technologies in the field,
@@ -124,8 +143,192 @@
             <a href="#" class="archive-btn">EXPLORE THE ARCHIVE</a>
             <a href="#" class="archive-btn">GET THE MAGAZINE</a>
         </div>
+    </section>
+
+    <section class="local" id="saved">
+        <p class="local-headings">Local favorites <a href="#">places to hike</a></p>
+
+        <div class="cards">
+            <div class="trail-card Matka">
+                <div class="card Matka">
+                    <img src="../imazhe/paul-on-matka-canyon-trail.jpg" alt="Matka Canyon Trail">
+                    <button type="button" class="save-btn" aria-label="Save Matka Canyon">&#9825;</button>
+                </div>
+
+                <p class="canyon">Kosovo</p>
+
+                <div class="rating">
+                    <span class="stars">&#9733; 4.3</span>
+                    <span class="dot">&middot;</span>
+                    <span class="difficulty">Moderate</span>
+                    <span class="dot">&middot;</span>
+                    <span class="distance">10 km</span>
+                </div>
+            </div>
+
+            <div class="trail-card Korab">
+                <div class="card Korab">
+                    <img src="../imazhe/Mount-Korab_highest-mountain-Albania_source-wikipedia.jpg" alt="Korab Trail">
+                    <button type="button" class="save-btn" aria-label="Save Korab">&#9825;</button>
+                </div>
+
+                <p class="Korab">Albania</p>
+
+                <div class="rating">
+                    <span class="stars">&#9733; 4.7</span>
+                    <span class="dot">&middot;</span>
+                    <span class="difficulty">Dangerous</span>
+                    <span class="dot">&middot;</span>
+                    <span class="distance">22 km</span>
+                </div>
+            </div>
+
+            <div class="trail-card Prizren">
+                <div class="card Prizeren">
+                    <img src="../imazhe/Prizren_Fortress_(2021).jpg" alt="Prizeren Trail">
+                    <button type="button" class="save-btn" aria-label="Save Prizeren">&#9825;</button>
+                </div>
+
+                <p class="Prizeren">Montenegro</p>
+
+                <div class="rating">
+                    <span class="stars">&#9733; 4.6</span>
+                    <span class="dot">&middot;</span>
+                    <span class="difficulty">Easy</span>
+                    <span class="dot">&middot;</span>
+                    <span class="distance">31 km</span>
+                </div>
+            </div>
+
+            <div class="trail-card Luboten">
+                <div class="card Luboten">
+                    <img src="../imazhe/R.jpeg" alt="Luboten Trail">
+                    <button type="button" class="save-btn" aria-label="Save Luboten">&#9825;</button>
+                </div>
+
+                <p class="Luboten">Greece</p>
+
+                <div class="rating">
+                    <span class="stars">&#9733; 4.4</span>
+                    <span class="dot">&middot;</span>
+                    <span class="difficulty">Extreme</span>
+                    <span class="dot">&middot;</span>
+                    <span class="distance">28 km</span>
+                </div>
+            </div>
+        </div>
+    </section>
 
     </section>
-    
+
+    <section class="adventure">
+        <div class="adventure-container">
+            <h2 class="adventure-heading">Adventure anywhere</h2>
+
+            <div class="adventure-grid">
+                <div class="adventure-category">
+                    <h3>Top cities</h3>
+                    <div class="category-columns">
+                        <ul>
+                            <li><a href="#">Bryce</a></li>
+                            <li><a href="#">Springdale</a></li>
+                            <li><a href="#">Sedona</a></li>
+                            <li><a href="#">Paradise</a></li>
+                            <li><a href="#">Estes Park</a></li>
+                            <li><a href="#">Yosemite Valley</a></li>
+                            <li><a href="#">North Bend</a></li>
+                            <li><a href="#">Mehama</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="#">Lake Mc Donald</a></li>
+                            <li><a href="#">Moab</a></li>
+                            <li><a href="#">Scottsdale</a></li>
+                            <li><a href="#">Honolulu</a></li>
+                            <li><a href="#">Boulder</a></li>
+                            <li><a href="#">Port Angeles</a></li>
+                            <li><a href="#">Bar Harbor</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="adventure-category">
+                    <h3>Top parks</h3>
+                    <div class="category-columns">
+                        <ul>
+                            <li><a href="#">Bryce Canyon National Park</a></li>
+                            <li><a href="#">Zion National Park</a></li>
+                            <li><a href="#">Mount Rainier National Park</a></li>
+                            <li><a href="#">Rocky Mountain National P...</a></li>
+                            <li><a href="#">Yosemite National Park</a></li>
+                            <li><a href="#">Glacier National Park</a></li>
+                            <li><a href="#">Arches National Park</a></li>
+                            <li><a href="#">Olympic National Park</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="#">Acadia National Park</a></li>
+                            <li><a href="#">Great Smoky Mountains N...</a></li>
+                            <li><a href="#">Shenandoah National Park</a></li>
+                            <li><a href="#">Grand Canyon National Park</a></li>
+                            <li><a href="#">Grand Teton National Park</a></li>
+                            <li><a href="#">Hawai'i Volcanoes National...</a></li>
+                            <li><a href="#">Cuyahoga Valley National P...</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="adventure-category">
+                    <h3>Top trails</h3>
+                    <div class="category-columns">
+                        <ul>
+                            <li><a href="#">Navajo Loop and Queens ...</a></li>
+                            <li><a href="#">Angels Landing Trail</a></li>
+                            <li><a href="#">Devil's Bridge Trail via Dry ...</a></li>
+                            <li><a href="#">Skyline Loop</a></li>
+                            <li><a href="#">Emerald Lake Trail</a></li>
+                            <li><a href="#">Vernal and Nevada Falls via...</a></li>
+                            <li><a href="#">Rattlesnake Ledge Trail</a></li>
+                            <li><a href="#">Trail of Ten Falls</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="#">Avalanche Lake</a></li>
+                            <li><a href="#">Scout Lookout via West Ri...</a></li>
+                            <li><a href="#">Cathedral Rock Trail</a></li>
+                            <li><a href="#">Sky Pond via Glacier Gorge...</a></li>
+                            <li><a href="#">Upper Yosemite Falls Trail</a></li>
+                            <li><a href="#">Delicate Arch Trail</a></li>
+                            <li><a href="#">Snow Lake Trail</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="adventure-category">
+                    <h3>Top points of interest</h3>
+                    <div class="category-columns">
+                        <ul>
+                            <li><a href="#">Lake Crescent</a></li>
+                            <li><a href="#">Witches Gulch</a></li>
+                            <li><a href="#">Colchuck Lake</a></li>
+                            <li><a href="#">Saguaro Lake</a></li>
+                            <li><a href="#">Mount Wachusett</a></li>
+                            <li><a href="#">Horsetooth Reservoir</a></li>
+                            <li><a href="#">Lake Ray Hubbard</a></li>
+                            <li><a href="#">Mount Wilson</a></li>
+                        </ul>
+                        <ul>
+                            <li><a href="#">Mossbrae Falls</a></li>
+                            <li><a href="#">Tunnel View</a></li>
+                            <li><a href="#">Dillon Falls</a></li>
+                            <li><a href="#">The Flatirons</a></li>
+                            <li><a href="#">Camanche Reservoir</a></li>
+                            <li><a href="#">Arch Rock</a></li>
+                            <li><a href="#">Pine Flat Lake</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="../JavaScript/front.js" defer></script>
 </body>
 </html>
