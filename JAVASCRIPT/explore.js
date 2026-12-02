@@ -200,8 +200,20 @@ const destData = {
             "../imazhe/italy-of-taormina-town-sicily-architecture-2048x1365.webp",
             "../imazhe/italyr-man-and-woman-standing-view-of-dolomites-2048x1364.webp",
             "../imazhe/italy-man-standing-in-front-of-deli-storefront-italy-1680x1120.jpg"
-        ]
+        ],
+         trips: [
+            {
+                tag: "Small Group Adventure",
+                title: "Hiking Corsica & Sardinia",
+                location: "France, Italy",
+                level: "Level 3+",
+                days: "11 Days",
+                price: "From $7,895",
+                img: "../imazhe/italytrip1-CORSARDN-punta-cristallo-sardinia-hiking-group-021224.webp"
+            },
+         ]
     },
+
     "Alps": {
         headline: "Trekking Trips to the Alpine Peaks",
         intro: "Alpine trails bring together snow-dusted summits, calm mountain lakes, and high meadows. Every day on the trail is planned to balance unforgettable views with comfortable recovery.",
