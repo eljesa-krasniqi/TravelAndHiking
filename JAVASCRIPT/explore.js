@@ -275,7 +275,27 @@ const destData = {
             "../imazhe/waterfall-ship-tourist-passengers-2048x1362.webp",
             "../imazhe/milford-sound-sunset-one-person-peaks-2048x1367.webp",
             "../imazhe/taranaki-coast-rock-arch-beach-one-person-2048x1536.webp",
-        ]
+        ],
+        trips: [
+    {
+        tag: "Cruise Collection",
+        title: "Antarctica: Voyage through the Ross Sea",
+        location: "New Zealand, Antarctica",
+        level: "Level 1+",
+        days: "28 Days",
+        price: "From $33,075",
+        img: "../imazhe/newzelandtrip2-PICANT-tourists-on-viewing-platform-sea-moutains-antarctica.webp"
+    },
+    {
+        tag: "Cruise Collection",
+        title: "Epic Antarctica: Crossing the 7th Continent",
+        location: "Antarctica, New Zealand, Argentina",
+        level: "Level 1+",
+        days: "34 Days",
+        price: "From $45,895",
+        img: "../imazhe/newzelandtrip1-ross-sea-scott-shackleton-zodiac-ship-penguins-2048x1346.webp"
+    }
+]
         
     },
     "Patagonia": {
