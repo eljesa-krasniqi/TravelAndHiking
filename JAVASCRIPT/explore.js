@@ -330,7 +330,20 @@ const destData = {
             "../imazhe/kilimanjaroexpr.jpg",
             "../imazhe/kilimanjaroe.jpg",
            
-        ]
+        ],
+        trips: [
+            {
+        tag: "Private Journey",
+        title: "Kilimanjaro Private Journey",
+        location: "Tanzania",
+        level: "Level 6+",
+        days: "11 Days",
+        price: "From $8,395",
+        img: "../imazhe/kilimanjaro-summit.jpg"
+            }
+     ]
+
+
     }
 };
 
