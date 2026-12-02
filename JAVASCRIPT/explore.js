@@ -294,7 +294,27 @@ const destData = {
             "../imazhe/patagonia-landscape-2048x1366.jpg.webp",
             "../imazhe/patagonia-sunset-mt-fitz-roy-2048x1366.jpg.webp",
             "../imazhe/patagonia-chef.webp",
-        ]
+        ],
+          trips: [
+    {
+        tag: "Cruise Collection",
+        title: "Darwin's Route: Cruising through Patagonia",
+        location: "Argentina, Chile",
+        level: "Level 1",
+        days: "9 Days",
+        price: "From $8,509",
+        img: "../imazhe/patagoniatrip1.-DARWINRT-australis-ventus-cruise-ship-glacier-chile-fjords-tour.jpg"
+    },
+    {
+        tag: "Cruise Collection",
+        title: "Tierra del Fuego, Punta Arenas to Ushuaia",
+        location: "Argentina, Chile",
+        level: "Level 1+",
+        days: "5 Days",
+        price: "From $2,435",
+        img: "../imazhe/patagoniatrip2-PATEXTPU-patagonia-argentina-cruise-ship-glacier-nature-tour-2048x1365.webp"
+    }
+   ]
     },
     "Himalayas": {
         headline: "Trekking Trips to High Glaciers",
