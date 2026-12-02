@@ -1019,6 +1019,7 @@ html, body {
     padding: 4px 8px;
     display: inline-block;
     margin-bottom: 10px;
+    align-self: flex-start;
 }
 
 .trip-info h4 {
@@ -1092,20 +1093,8 @@ body {
     background-color: #c3d6cd;
 }
 .destination-details-section {
-    background-color:#dce6df;
-    padding-top: 28px;
+    background-color: hwb(160 95% 3%);
+    padding-top: 20px;
     border-radius: 20px;
-}
-.all-trips-subtitle {
-    margin: 6px 0 0 0;
-    font-family: Arial, sans-serif;
-    font-size: 14px;
-    color: #475569;
-}
-.trips-footer-note {
-    margin: 0;
-    font-family: Arial, sans-serif;
-    font-size: 13px;
-    color: #334155;
 }
 

@@ -274,6 +274,7 @@ const destData = {
         location: "Italy, Switzerland, Austria, Liechtenstein",
         level: "Level 3+",
         days: "12 Days",
+        price:"From$8,495",
         img: "../imazhe/alptrip2-BERGAMO-weissfluhjoch-hiking-tour-switzerland-012224.webp"
     },
     {
@@ -282,6 +283,7 @@ const destData = {
         location: "France, Italy, Switzerland",
         level: "Level 3",
         days: "11 Days",
+        price: "From $7,9955",
         img: "../imazhe/alptrip1-ENGADIN-morteratsch-glacier-engadin-swiss-alps-hiker.webp"
     }
 ]
@@ -322,7 +324,8 @@ const destData = {
         price: "From $45,895",
         img: "../imazhe/newzelandtrip1-ross-sea-scott-shackleton-zodiac-ship-penguins-2048x1346.webp"
     }
-]
+],
+
         
     },
     "Patagonia": {
