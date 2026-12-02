@@ -257,7 +257,34 @@ const destData = {
             "../imazhe/alps-italy-meal.jpg.webp",
             "../imazhe/alps-waterfall-switzerland-2048x2048.jpg.webp",
         
-        ]
+        ],
+        trips: [
+    {
+        tag: "Small Group Adventure",
+        title: "Hiking Engadine to Lake Como",
+        location: "Switzerland, Italy",
+        level: "Level 4",
+        days: "11 Days",
+        price: "From $9,695",
+        img: "../imazhe/alptrip3-switzerland-matterhorn-hikers-lake.webp"
+    },
+    {
+        tag: "Small Group Adventure",
+        title: "Hiking Bergamo to Innsbruck",
+        location: "Italy, Switzerland, Austria, Liechtenstein",
+        level: "Level 3+",
+        days: "12 Days",
+        img: "../imazhe/alptrip2-BERGAMO-weissfluhjoch-hiking-tour-switzerland-012224.webp"
+    },
+    {
+        tag: "Small Group Adventure",
+        title: "Treasures of Mont Blanc",
+        location: "France, Italy, Switzerland",
+        level: "Level 3",
+        days: "11 Days",
+        img: "../imazhe/alptrip1-ENGADIN-morteratsch-glacier-engadin-swiss-alps-hiker.webp"
+    }
+]
     },
     "New Zealand": {
         headline: "Trekking Trips Through Green Valleys",
