@@ -285,7 +285,16 @@ const destData = {
         days: "11 Days",
         price: "From $7,9955",
         img: "../imazhe/alptrip1-ENGADIN-morteratsch-glacier-engadin-swiss-alps-hiker.webp"
-    }
+    },
+    {
+     tag: "Small Group Adventure",
+     title: "Hiking in Slovenia",
+     location: "Slovenia",
+     level: "Level 3",
+     days: "12 Days",
+     price: "From $6,495",
+     img: "../imazhe/alpsss-BLANCMED-hikers-cross-lac-du-vaches-french-alps-vanoise-012324.jpg"
+            },
 ]
     },
     "New Zealand": {
@@ -323,11 +332,30 @@ const destData = {
         days: "34 Days",
         price: "From $45,895",
         img: "../imazhe/newzelandtrip1-ross-sea-scott-shackleton-zodiac-ship-penguins-2048x1346.webp"
-    }
-],
+    },
+    {
+        tag: "Small Group Adventure",
+        title: "New Zealand: Hidden Treasures of the Far North",
+        location: "New Zealand",
+        level: "Level 2+",
+        days: "9 Days",
+        price: "From $6,295",
+        img: "../imazhe/newzelandddd-bridge-to-nowhere-new-zealand-wanganui.webp"
+    },
+    {
+        tag: "Small Group Adventure",
+        title: "Hiker's Journey to New Zealand",
+        location: "New Zealand",
+        level: "Level 4",
+        days: "12 Days",
+        price: "From $7,895",
+        img: "../imazhe/newzelanda-NZOTBP-two-backpackers-hiking-trail-christchurch-new-zealand.webp"
+    },
+]
+
 
         
-    },
+},
     "Patagonia": {
         headline: "Trekking Trips Across Wild Horizons",
         intro: "Patagonia offers wide-open spaces, dramatic granite towers, and crisp southern winds. It is built for hikers drawn to bold landscapes and raw natural beauty.",
@@ -345,7 +373,7 @@ const destData = {
             "../imazhe/patagonia-sunset-mt-fitz-roy-2048x1366.jpg.webp",
             "../imazhe/patagonia-chef.webp",
         ],
-          trips: [
+        trips: [
     {
         tag: "Cruise Collection",
         title: "Darwin's Route: Cruising through Patagonia",
@@ -363,6 +391,24 @@ const destData = {
         days: "5 Days",
         price: "From $2,435",
         img: "../imazhe/patagoniatrip2-PATEXTPU-patagonia-argentina-cruise-ship-glacier-nature-tour-2048x1365.webp"
+    },
+    {
+        tag: "Small Group Adventure",
+        title: "Patagonia: Tracking Pumas & Cruising the Fjords",
+        location: "Argentina, Chile",
+        level: "Level 2",
+        days: "11 Days",
+        price: "From $14,395",
+        img: "../imazhe/patagonia33-PATWILD-petrohue-waterfalls-chile-landscape.jpg"
+    },
+    {
+        tag: "Small Group Adventure",
+        title: "Remote Parks of Patagonia's Wild North",
+        location: "Chile",
+        level: "Level 3",
+        days: "10 Days",
+        price: "From $8,795",
+        img: "../imazhe/patagoniaa-PATPUMAS-puma-tracking-trip-torres-del-paine-patagonia-012424.webp"
     }
    ]
     },
