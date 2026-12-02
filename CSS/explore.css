@@ -770,12 +770,15 @@ html, body {
     font-family: Georgia, 'Times New Roman', serif;
     position: relative;
 }
-
 .exp-top-bar {
-    display: flex;
-    justify-content: flex-end;
-    padding: 0 24px 10px 24px;
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    z-index: 30;
+    padding: 0;
+    margin: 0;
 }
+
 
 .dest-close-btn {
     padding: 6px 14px;
@@ -787,6 +790,10 @@ html, body {
     font-size: 13px;
     font-weight: bold;
     cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+   
 }
 
 .dest-close-btn:hover {
@@ -1069,4 +1076,10 @@ html, body {
     padding: 10px 20px;
     text-decoration: none;
     border-radius: 4px;
+}
+.trip-price {
+    font-size: 14px;
+    font-weight: 700;
+    color: #162846;
+    margin-top: 10px;
 }
