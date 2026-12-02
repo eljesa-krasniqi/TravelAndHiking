@@ -793,7 +793,7 @@ html, body {
     background-color: #f1f5f9;
 }
 
-/* 1. Hyrja dy-kolonëshe */
+
 .exp-intro-grid {
     max-width: 1200px;
     margin: 0 auto 64px auto;
@@ -822,7 +822,7 @@ html, body {
     color: #374151;
 }
 
-/* 2. Pikat kryesore + foto djathtas */
+
 .exp-special-section {
     max-width: 1200px;
     margin: 0 auto 70px auto;
@@ -873,7 +873,7 @@ html, body {
     border-radius: 4px;
 }
 
-/* 3. Seksioni i errët "Experience ..." + galeria */
+
 .exp-dark-showcase {
     background-color: #07192b;
     padding: 54px 0 64px 0;
@@ -950,4 +950,123 @@ html, body {
         flex: 0 0 100%;
         height: 250px;
     }
+}
+.all-trips {
+    max-width: 1280px;
+    margin: 50px auto 80px;
+    padding: 0 24px;
+}
+
+.all-trips-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.all-trips-top h3 {
+    font-size: 32px;
+    font-weight: normal;
+}
+
+.all-trips-top a {
+    font-size: 12px;
+    color: #111;
+    text-decoration: none;
+    border-bottom: 1px solid #111;
+}
+
+.trips-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.trip-box {
+    border: 1px solid #e0e0e0;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.trip-box img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.trip-info {
+    padding: 15px;
+}
+
+.trip-info .tag {
+    background: #e6e2d8;
+    font-size: 11px;
+    padding: 4px 8px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.trip-info h4 {
+    font-size: 19px;
+    font-weight: normal;
+    margin: 0 0 12px 0;
+}
+
+.trip-info p {
+    font-size: 13px;
+    color: #555;
+    margin: 6px 0;
+}
+
+.trip-bottom {
+    display: flex;
+    border-top: 1px solid #e0e0e0;
+    font-size: 12px;
+}
+
+.trip-bottom span,
+.trip-bottom a {
+    flex: 1;
+    padding: 12px;
+    text-align: center;
+}
+
+.trip-bottom span {
+    flex: 1;
+    padding: 12px 10px;
+    text-align: center;
+    color: #555;
+    font-weight: 500;
+}
+
+
+.trip-bottom a {
+    color: #162846;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+@media (max-width: 1024px) {
+    .trips-row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .trips-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+.contact-more-btn {
+    display: inline-block;
+    margin-top: 18px;
+    background: #162846;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 4px;
 }
