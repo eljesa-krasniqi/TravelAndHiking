@@ -352,7 +352,18 @@ const destData = {
             "../imazhe/himalayas-punakha-dzong-2048x1212.jpg.webp",
             "../imazhe/himalyas-snow-leopard-2048x1338.jpg.webp",
             "../imazhe/himalayas-blue-bird-2048x1365.webp",
-        ]
+        ],
+        trips: [
+    {
+        tag: "Private Journey",
+        title: "Bhutan Private Journey",
+        location: "Bhutan",
+        level: "Level 3",
+        days: "9 Days",
+        price: "From $4,895",
+        img: "../imazhe/himalayastrip1-DSPJBHUT10-tourist-spinning-prayer-wheels-bhutan.webp"
+    }
+]
     },
     "Kilimanjaro": {
         headline: "Trekking Trips to the Roof of Africa",
