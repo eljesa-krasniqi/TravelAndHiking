@@ -211,6 +211,34 @@ const destData = {
                 price: "From $7,895",
                 img: "../imazhe/italytrip1-CORSARDN-punta-cristallo-sardinia-hiking-group-021224.webp"
             },
+            {
+                tag: "Small Group Adventure",
+                title: "Hiking the Tour du Mont Blanc",
+                location: "France, Italy, Switzerland",
+                level: "Level 5",
+                days: "9 Days",
+                price: "From $6,995",
+                img: "../imazhe/italytrip2reflection-mountain-tour-du-mont-blanc-alps-adventure-couple-012224.webp"
+            },
+            {
+                tag: "Small Group Adventure",
+                title: "Hiking in the Cortina Dolomites",
+                location: "Italy",
+                level: "Level 4/5",
+                days: "8 Days",
+                price: "From $6,195",
+                img: "../imazhe/italytrip1-CORSARDN-punta-cristallo-sardinia-hiking-group-021224.webp"
+            },
+            {
+                tag: "Small Group Adventure",
+                title: "Hiking Amalfi & Capri",
+                location: "Italy",
+                level: "Level 3+",
+                days: "9 Days",
+                price: "From $7,795",
+                img: "../imazhe/italytrip4-AMALFI-sentiero-degli-dei-coastal-hiking-trail-italy.webp"
+            }
+    
          ]
     },
 
