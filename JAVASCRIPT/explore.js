@@ -438,6 +438,33 @@ const destData = {
         days: "9 Days",
         price: "From $4,895",
         img: "../imazhe/himalayastrip1-DSPJBHUT10-tourist-spinning-prayer-wheels-bhutan.webp"
+    },
+    {
+        tag: "Small Group Adventure",
+        title: "Nepal: Lodge to Lodge Hiking in Upper Mustang",
+        location: "Nepal",
+        level: "Level 4",
+        days: "16 Days",
+        price: "From $8,195",
+        img: "../imazhe/himalayass-MUSTLODG-mustang-nepal-village-stupa.webp"
+    },
+    {
+        tag: "Small Group Adventure",
+        title: "Pakistan: Hiking the Hunza Valley",
+        location: "Pakistan",
+        level: "Level 3+",
+        days: "17 Days",
+        price: "From $10,595",
+        img: "../imazhe/himalayassss-zanskar-tourist-happy-monk-ladakh.webp"
+    },
+    {
+        tag: "Small Group Adventure",
+        title: "Hiker's Journey to Ladakh",
+        location: "India",
+        level: "Level 3+",
+        days: "12 Days",
+        price: "From $8,395",
+        img: "../imazhe/himalayastrip5-gilgit-hunza-pakistan-mountains-blue-sky-2048x1365.webp"
     }
 ]
     },
@@ -467,8 +494,35 @@ const destData = {
         days: "11 Days",
         price: "From $8,395",
         img: "../imazhe/kilimanjaro-summit.jpg"
-            }
-     ]
+    },
+    {
+        tag: "Small Group Adventure",
+        title: "7 Days Machame Route",
+        location: "Tanzania (Kilimanjaro)",
+        level: "Level 5",
+        days: "7 Days",
+        price: "From $2,185",
+        img: "../imazhe/lite-series-09.jpg"
+    },
+   {
+        tag: "Small Group Adventure",
+        title: "8 Days Lemosho Route Trek",
+        location: "Tanzania (Kilimanjaro)",
+        level: "Level 5+",
+        days: "8 Days",
+        price: "From $2,520",
+        img: "../imazhe/kilimanjaro-campers-2048x2048.jpg"
+    },
+    {
+        tag: "Small Group Adventure",
+        title: "6 Days Marangu Route",
+        location: "Tanzania (Kilimanjaro)",
+        level: "Level 5",
+        days: "6 Days",
+        price: "From $2,145",
+        img: "../imazhe/feti-2-7ii-2ajh.jpg"
+    }    
+]
 
 
     }
