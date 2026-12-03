@@ -147,6 +147,7 @@ const destinationsData = {
         ]
     }
 };
+
 const params = new URLSearchParams(window.location.search);
 const placeKey = (params.get("place") || "peru").toLowerCase();
 const current = destinationsData[placeKey] || destinationsData.peru;

@@ -25,6 +25,7 @@ body {
     background: #090b09;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
+
 .logo {
     display: flex;
     align-items: center;
@@ -63,6 +64,7 @@ body {
     font-weight: bold;
     transition: color 0.2s ease;
 }
+
 .menu-links a:hover {
     color: #79e373;
 }
@@ -155,6 +157,7 @@ body {
     height: 1px;
     background-color: #d4af37;
 }
+
 .dest-hero-content h1 {
     font-family: Georgia, 'Times New Roman', serif;
     font-size: 56px;
@@ -402,6 +405,7 @@ body {
 .dest-review-arrow:hover {
     background-color: #e5e7eb;
 }
+
 .dest-review-arrow.prev {
     left: -4px;
 }
