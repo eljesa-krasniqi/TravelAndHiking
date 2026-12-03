@@ -402,3 +402,73 @@ body {
 .dest-review-arrow:hover {
     background-color: #e5e7eb;
 }
+.dest-review-arrow.prev {
+    left: -4px;
+}
+
+.dest-review-arrow.next {
+    right: -4px;
+}
+
+@media (max-width: 960px) {
+    .menu {
+        padding: 0 20px;
+    }
+
+    .nav-right,
+    .menu-links {
+        gap: 16px;
+    }
+
+    .dest-hero {
+        height: 360px;
+    }
+
+    .dest-hero-content h1 {
+        font-size: 38px;
+    }
+
+    .dest-intro {
+        padding: 56px 24px;
+    }
+
+    .dest-intro-inner {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .dest-split {
+        grid-template-columns: 1fr;
+    }
+
+    .dest-split-left {
+        padding: 28px 24px;
+    }
+
+    .dest-split-right {
+        min-height: 340px;
+        height: 340px;
+    }
+
+    .dest-split-left .dest-reviews {
+        margin-top: 40px;
+        padding: 22px 16px;
+    }
+
+    .dest-reviews-stage {
+        min-height: 110px;
+        padding: 0 32px;
+    }
+
+    .dest-review-quote {
+        font-size: 17px;
+    }
+
+    .dest-review-arrow.prev {
+        left: -4px;
+    }
+
+    .dest-review-arrow.next {
+        right: -4px;
+    }
+}
