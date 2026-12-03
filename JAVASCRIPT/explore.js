@@ -498,7 +498,7 @@ const destData = {
     {
         tag: "Small Group Adventure",
         title: "7 Days Machame Route",
-        location: "Tanzania (Kilimanjaro)",
+        location: "Marangu ",
         level: "Level 5",
         days: "7 Days",
         price: "From $2,185",
@@ -507,16 +507,16 @@ const destData = {
    {
         tag: "Small Group Adventure",
         title: "8 Days Lemosho Route Trek",
-        location: "Tanzania (Kilimanjaro)",
+        location: "Lemosho ",
         level: "Level 5+",
         days: "8 Days",
         price: "From $2,520",
-        img: "../imazhe/kilimanjaro-campers-2048x2048.jpg"
+        img: "../imazhe/kilimanjaro-campers-2048x2048.jpg.webp"
     },
     {
         tag: "Small Group Adventure",
         title: "6 Days Marangu Route",
-        location: "Tanzania (Kilimanjaro)",
+        location: "Tanzania ",
         level: "Level 5",
         days: "6 Days",
         price: "From $2,145",
