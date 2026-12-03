@@ -147,3 +147,63 @@ const destinationsData = {
         ]
     }
 };
+const params = new URLSearchParams(window.location.search);
+const placeKey = (params.get("place") || "peru").toLowerCase();
+const current = destinationsData[placeKey] || destinationsData.peru;
+
+document.title = `${current.heroTitle} — Edge`;
+document.getElementById("heroRegion").textContent = current.region;
+document.getElementById("heroTitle").textContent = current.heroTitle;
+document.getElementById("heroImg").src = current.heroImg;
+document.getElementById("heroImg").alt = current.heroTitle;
+
+document.getElementById("introHeading").textContent = current.introHeading;
+document.getElementById("introText").textContent = current.introText;
+
+document.getElementById("splitHeading").textContent = current.splitHeading;
+document.getElementById("splitImg").src = current.splitImg;
+document.getElementById("splitImg").alt = current.heroTitle;
+
+const bookBtn = document.getElementById("bookBtn");
+bookBtn.textContent = current.ctaText;
+bookBtn.href = `book.html?destination=${encodeURIComponent(placeKey)}`;
+
+const list = document.getElementById("highlightsList");
+list.innerHTML = current.highlights
+    .map(item => `<li><strong>${item.title}</strong> — ${item.text}</li>`)
+    .join("");
+
+    const reviews = current.reviews || [];
+let reviewIndex = 0;
+
+const reviewQuoteEl = document.getElementById("reviewQuote");
+const reviewAuthorEl = document.getElementById("reviewAuthor");
+const reviewLocationEl = document.getElementById("reviewLocation");
+const prevReviewBtn = document.getElementById("prevReviewBtn");
+const nextReviewBtn = document.getElementById("nextReviewBtn");
+
+function renderReview() {
+    if (!reviews.length || !reviewQuoteEl) return;
+    const item = reviews[reviewIndex];
+    reviewQuoteEl.textContent = item.quote;
+    reviewAuthorEl.textContent = item.author;
+    reviewLocationEl.textContent = item.location;
+}
+
+if (prevReviewBtn) {
+    prevReviewBtn.addEventListener("click", () => {
+        if (!reviews.length) return;
+        reviewIndex = (reviewIndex - 1 + reviews.length) % reviews.length;
+        renderReview();
+    });
+}
+
+if (nextReviewBtn) {
+    nextReviewBtn.addEventListener("click", () => {
+        if (!reviews.length) return;
+        reviewIndex = (reviewIndex + 1) % reviews.length;
+        renderReview();
+    });
+}
+
+renderReview();
