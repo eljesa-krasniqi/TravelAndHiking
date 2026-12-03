@@ -30,11 +30,9 @@ body {
     display: flex;
 }
 
-/* Dy kolonat me lëvizje të lëmuar */
 .form-side,
 .visual-side {
     width: 50%;
-    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .form-side {
@@ -65,28 +63,6 @@ body {
     display: flex;
     flex-direction: column;
     gap: 12px;
-    transition: opacity 0.35s ease, transform 0.45s ease;
-}
-
-.signup-form {
-    display: none;
-}
-
-.auth-card.is-signup .login-form {
-    display: none;
-}
-
-.auth-card.is-signup .signup-form {
-    display: flex;
-}
-
-/* Kur klikohet Create account: formularët shkojnë djathtas (+100%) dhe fotoja majtas (-100%) */
-.auth-card.is-signup .form-side {
-    transform: translateX(100%);
-}
-
-.auth-card.is-signup .visual-side {
-    transform: translateX(-100%);
 }
 
 .eyebrow {
@@ -150,19 +126,30 @@ input:focus {
     transform: scale(0.99);
 }
 
+.form-feedback {
+    font-size: 13px;
+    font-weight: 600;
+    min-height: 18px;
+}
+
+.form-feedback.is-error {
+    color: #c83232;
+}
+
+.form-feedback.is-success {
+    color: #0d5826;
+}
+
 .switch-text {
-    margin-top: 10px;
+    margin-top: 6px;
     font-size: 14px;
     color: #4b5563;
 }
 
-.link-btn {
-    background: none;
-    border: none;
+.switch-link {
     color: #0d5826;
     font-weight: bold;
     font-size: 14px;
-    cursor: pointer;
     text-decoration: underline;
     margin-left: 4px;
 }
@@ -183,7 +170,6 @@ input:focus {
     width: 100%;
     height: 100%;
     object-fit: cover;
-    transition: opacity 0.3s ease;
 }
 
 .visual-overlay {
@@ -232,12 +218,15 @@ input:focus {
         width: 100%;
     }
 
-    .visual-side {
-        min-height: 240px;
+    .form-side {
+        padding: 64px 24px 36px;
     }
 
-    .auth-card.is-signup .form-side,
-    .auth-card.is-signup .visual-side {
-        transform: none;
+    .back-link {
+        left: 24px;
+    }
+
+    .visual-side {
+        min-height: 240px;
     }
 }
