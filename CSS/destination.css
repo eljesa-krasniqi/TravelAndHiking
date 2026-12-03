@@ -155,3 +155,250 @@ body {
     height: 1px;
     background-color: #d4af37;
 }
+.dest-hero-content h1 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 56px;
+    font-weight: 400;
+    letter-spacing: 0.3px;
+    text-shadow: 0 2px 16px rgba(0, 0, 0, 0.45);
+}
+
+/* 2. INTRO SECTION */
+.dest-intro {
+    background-color: #ffffff;
+    padding: 84px 48px;
+    border-bottom: 1px solid #eceeed;
+}
+
+.dest-intro-inner {
+    max-width: 1140px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.25fr;
+    gap: 64px;
+    align-items: start;
+}
+
+.dest-intro-left h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #161817;
+}
+
+.dest-intro-right p {
+    font-size: 16.5px;
+    line-height: 1.8;
+    color: #374151;
+}
+
+/* 3. SPLIT SECTION */
+.dest-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: flex-start;
+    min-height: 540px;
+    background-color: #f9faf9;
+}
+
+.dest-split-left {
+    padding: 36px 64px 48px 84px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.dest-split-left h2 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 38px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #161817;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.dest-highlights {
+    list-style: disc;
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin-bottom: 28px;
+}
+
+.dest-highlights li {
+    font-size: 17.5px;
+    line-height: 1.7;
+    color: #374151;
+}
+
+.dest-highlights li strong {
+    color: #111827;
+    font-weight: 700;
+}
+
+.dest-cta-row {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.dest-btn-primary {
+    display: inline-block;
+    background-color: #103b5c;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 13px 28px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+    box-shadow: 0 6px 16px rgba(16, 59, 92, 0.22);
+    transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dest-btn-primary:hover {
+    background-color: #19527d;
+    transform: translateY(-1px);
+    box-shadow: 0 8px 20px rgba(16, 59, 92, 0.28);
+}
+
+.dest-btn-back {
+    color: #374151;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.dest-btn-back:hover {
+    color: #0d5826;
+}
+
+.dest-split-right {
+    width: 100%;
+    height: 100%;
+    min-height: 540px;
+    overflow: hidden;
+}
+
+.dest-split-right img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* 4. REVIEWS FROM OUR CLIENTS */
+.dest-split-left .dest-reviews {
+    width: 100%;
+    background-color: #061826;
+    color: #ffffff;
+    margin: 85px 0 24px;
+    padding: 32px 26px;
+    border-radius: 8px;
+    border: 1px solid rgba(184, 148, 86, 0.35);
+    box-shadow: 0 10px 24px rgba(6, 24, 38, 0.16);
+}
+
+.dest-reviews-inner {
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+.dest-reviews-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.dest-reviews-line {
+    flex: 1;
+    max-width: 75px;
+    height: 1px;
+    background-color: #b89456;
+}
+
+.dest-reviews-kicker {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: #f9fafb;
+    white-space: nowrap;
+}
+
+.dest-reviews-stage {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 125px;
+    padding: 0 38px;
+}
+
+.dest-review-content {
+    max-width: 100%;
+    text-align: center;
+}
+
+.dest-review-quote {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-style: italic;
+    font-size: 21px;
+    line-height: 1.52;
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.dest-review-divider {
+    width: 100%;
+    max-width: 280px;
+    height: 1px;
+    background-color: #b89456;
+    margin: 0 auto 10px;
+}
+
+.dest-review-author {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #ffffff;
+    margin-bottom: 4px;
+}
+
+.dest-review-location {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 13.5px;
+    color: #d1d5db;
+}
+
+.dest-review-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 32px;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #0b1620;
+    border: none;
+    font-size: 19px;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    transition: background-color 0.2s ease;
+}
+
+.dest-review-arrow:hover {
+    background-color: #e5e7eb;
+}
