@@ -562,7 +562,6 @@ function showDestination(name, shouldScroll) {
             tripsCards += '<p>Level: ' + trip.level + '</p>';
             tripsCards += '<p>Duration: ' + trip.days + '</p>';
             if (trip.price) {
-                tripsCards += '<p class="trip-price">' + trip.price + '</p>';
             }
             tripsCards += '</div>';
             tripsCards += '</div>';
