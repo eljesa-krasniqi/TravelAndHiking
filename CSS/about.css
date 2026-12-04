@@ -303,3 +303,195 @@ body {
     font-size: 14px;
     color: #4b5563;
 }
+
+
+.about-community {
+    padding: 80px 40px;
+    background-color: white;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.community-grid {
+    overflow: hidden;
+}
+
+.community-card {
+    float: left;
+    width: 23%;
+    margin-right: 2%;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: white;
+}
+
+.community-card:hover {
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.community-card img {
+    width: 100%;
+    height: 190px;
+}
+
+.community-body {
+    padding: 20px;
+}
+
+.community-body h3 {
+    font-size: 19px;
+    color: #161817;
+    margin-bottom: 8px;
+}
+
+.community-body p {
+    font-size: 14px;
+    color: #4b5563;
+}
+
+.about-history {
+    padding: 80px 40px;
+    background-color: #090b09;
+    color: white;
+}
+
+.about-history .eyebrow {
+    color: #79e373;
+}
+
+.about-history h2 {
+    color: white;
+}
+
+.timeline-grid {
+    overflow: hidden;
+}
+
+.milestone {
+    float: left;
+    width: 23%;
+    margin-right: 2%;
+    border-left: 3px solid #79e373;
+    padding-left: 18px;
+}
+
+.milestone-year {
+    font-size: 24px;
+    font-weight: bold;
+    color: #79e373;
+    margin-bottom: 6px;
+}
+
+.milestone h3 {
+    font-size: 17px;
+    color: white;
+    margin-bottom: 8px;
+}
+
+.milestone p {
+    font-size: 14px;
+    color: #d1d5db;
+}
+
+.about-visit {
+    padding: 72px 40px;
+    background-color: #f6f8f6;
+}
+
+.visit-box {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 44px;
+    overflow: hidden;
+}
+
+.visit-text {
+    float: left;
+    width: 65%;
+}
+
+.visit-text h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #161817;
+}
+
+.visit-text p {
+    font-size: 15px;
+    color: #4b5563;
+}
+
+.visit-actions {
+    float: right;
+    margin-top: 20px;
+}
+
+.btn-outline {
+    display: inline-block;
+    border: 2px solid #161817;
+    color: #161817;
+    text-decoration: none;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.btn-outline:hover {
+    background-color: #161817;
+    color: white;
+}
+
+.about-footer {
+    background-color: #090b09;
+    color: #d1d5db;
+    padding: 60px 40px 32px;
+}
+
+.footer-inner {
+    width: 1180px;
+    margin: 0px auto 40px;
+    overflow: hidden;
+}
+
+.footer-col {
+    float: left;
+    width: 25%;
+}
+
+.footer-col h4 {
+    color: white;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col li {
+    margin-bottom: 9px;
+}
+
+.footer-col a {
+    text-decoration: none;
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+.footer-col a:hover {
+    color: #79e373;
+}
+
+.footer-bottom {
+    width: 1180px;
+    margin: 0px auto;
+    padding-top: 24px;
+    border-top: 1px solid #333333;
+    font-size: 13px;
+    color: #9ca3af;
+}
