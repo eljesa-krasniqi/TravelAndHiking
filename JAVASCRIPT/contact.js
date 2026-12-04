@@ -1,46 +1,35 @@
-const f = document.getElementById("contactForm");
-const a = document.getElementById("fullName");
-const b = document.getElementById("email");
-const c = document.getElementById("topic");
-const d = document.getElementById("message");
+const form = document.getElementById("contactForm");
 
-const ea = document.getElementById("nameError");
-const eb = document.getElementById("emailError");
-const ed = document.getElementById("messageError");
-const s = document.getElementById("formStatus");
+form.addEventListener("submit", function (event) {
+    event.preventDefault();
 
-f.addEventListener("submit", function (e) {
-    e.preventDefault();
+    const name = document.getElementById("fullName").value;
+    const email = document.getElementById("email").value;
+    const topic = document.getElementById("topic").value;
+    const message = document.getElementById("message").value;
 
-    ea.textContent = "";
-    eb.textContent = "";
-    ed.textContent = "";
-    s.textContent = "";
+    document.getElementById("nameError").textContent = "";
+    document.getElementById("emailError").textContent = "";
+    document.getElementById("messageError").textContent = "";
+    document.getElementById("formStatus").textContent = "";
 
-    const x1 = a.value;
-    const x2 = b.value;
-    const x3 = c.value;
-    const x4 = d.value;
-
-    if (x1 == "") {
-        ea.textContent = "Please enter your name.";
-        return;
+    if (name === "") {
+        document.getElementById("nameError").textContent = "Please enter your name.";
+    } else {
+        if (email === "") {
+            document.getElementById("emailError").textContent = "Please enter a valid email address.";
+        } else {
+            if (email.indexOf("@") === -1) {
+                document.getElementById("emailError").textContent = "Please enter a valid email address.";
+            } else {
+                if (message.length < 10) {
+                    document.getElementById("messageError").textContent = "Please write at least 10 characters.";
+                } else {
+                    document.getElementById("formStatus").textContent =
+                        "Thanks, " + name + "! Your \"" + topic + "\" message has been received. We'll reply to " + email + " within 24 hours.";
+                    document.getElementById("formStatus").classList.add("is-success");
+                }
+            }
+        }
     }
-
-    if (x2 == "") {
-        eb.textContent = "Please enter a valid email address.";
-        return;
-    }
-    if (x2.indexOf("@") == -1) {
-        eb.textContent = "Please enter a valid email address.";
-        return;
-    }
-
-    if (x4.length < 10) {
-        ed.textContent = "Please write at least 10 characters.";
-        return;
-    }
-
-    s.textContent = "Thanks, " + x1 + "! Your \"" + x3 + "\" message has been received. We'll reply to " + x2 + " within 24 hours.";
-    s.classList.add("is-success");
 });
