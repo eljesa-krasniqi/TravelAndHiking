@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacting Page for Edge</title>
+</head>
+<body>
+
+    <header class="top-nav">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">
+                <img src="../imazhe/download (1).png" alt="Go Leaf logo">
+                <span>Edge</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="explore.html">Explore</a>
+                <a href="contact.html" class="is-active">Contact</a>
+                <a href="login.html" class="nav-login">Log in</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="contact-hero">
+            <div class="contact-hero-inner">
+                <span class="contact-eyebrow">GET IN TOUCH</span>
+                <h1 class="contact-title">Let's talk.</h1>
+                <p class="contact-subtitle">We reply within 24 hours.</p>
+            </div>
+        </section>
+
+        <section class="contact-main">
+            <div class="contact-grid">
+                <div class="form-card">
+                    <h2>Send us a message</h2>
+                    <p class="form-intro">Have a question about a trail, GPS tracking, partnership, or account? Drop a note below.</p>
+
+                    <form id="contactForm" class="contact-form">
+                        <div class="field-row">
+                            <div class="field">
+                                <label for="fullName">Full name</label>
+                                <input type="text" id="fullName" name="fullName" placeholder="Your name">
+                                <span class="error-msg" id="nameError"></span>
+                            </div>
+
+                            <div class="field">
+                                <label for="email">Email address</label>
+                                <input type="email" id="email" name="email" placeholder="you@example.com">
+                                <span class="error-msg" id="emailError"></span>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="topic">Topic</label>
+                            <select id="topic" name="topic">
+                                <option>Trails &amp; Routes</option>
+                                <option>GPS &amp; Mobile App</option>
+                                <option>Account &amp; Saved Trails</option>
+                                <option>Partnerships &amp; Press</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us what you need help with..."></textarea>
+                            <span class="error-msg" id="messageError"></span>
+                        </div>
+
+                        <button type="submit" class="submit-btn">Send Message</button>
+
+                        <div class="form-status" id="formStatus"></div>
+                    </form>
+                </div>
+
+                <div class="info-column">
+                    <div class="info-card">
+                        <h3>Direct channels</h3>
+                        <ul class="info-list">
+                            <li>
+                                <span class="info-label">General &amp; Support</span>
+                                <a href="mailto:hello@edge.app">hello@goleaf.app</a>
+                            </li>
+                            <li>
+                                <span class="info-label">Partnerships</span>
+                                <a href="mailto:partners@edge.app">partners@edge.app</a>
+                            </li>
+                            <li>
+                                <span class="info-label">Base</span>
+                                <span>Prishtina, Kosovo</span>
+                            </li>
+                            <li>
+                                <span class="info-label">Response Window</span>
+                                <span>Mon-Sat, within 24 hours</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="info-card faq-card">
+                        <h3>Quick answers</h3>
+                        <div class="faq-item">
+                            <h4>Can I submit a new hiking route?</h4>
+                            <p>Yes—select <b>Trails &amp; Routes</b> and include the trail name, starting point, and approximate distance.</p>
+                        </div>
+                        <div class="faq-item">
+                            <h4>Need help with your login?</h4>
+                            <p>Visit the <a href="login.html">Log in</a> page or reach out with the email tied to your account.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+</body>
+</html>
