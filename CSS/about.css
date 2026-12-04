@@ -168,3 +168,40 @@ body {
     max-width: 660px;
     margin: 0 auto;
 }
+.subnav {
+    background-color: #111512;
+    border-bottom: 2px solid #79e373;
+}
+
+.subnav-inner {
+    width: 1180px;
+    margin: 0px auto;
+    padding: 14px 40px;
+}
+
+.subnav-inner a {
+    display: inline-block;
+    text-decoration: none;
+    color: #d1d5db;
+    font-size: 14px;
+    font-weight: bold;
+    margin-right: 28px;
+}
+
+.subnav-inner a:hover {
+    color: #79e373;
+}
+
+.section-inner {
+    width: 1180px;
+    margin: 0px auto;
+}
+
+.eyebrow {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #1f7a3e;
+    margin-bottom: 10px;
+}
