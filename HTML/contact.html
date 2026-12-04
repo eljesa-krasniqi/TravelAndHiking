@@ -14,7 +14,7 @@
                 <span>Edge</span>
             </a>
 
-            <nav class="nav-links">
+            <nav class="nav-links" aria-label="Primary navigation">
                 <a href="index.html">Home</a>
                 <a href="explore.html">Explore</a>
                 <a href="contact.html" class="is-active">Contact</a>
@@ -38,17 +38,17 @@
                     <h2>Send us a message</h2>
                     <p class="form-intro">Have a question about a trail, GPS tracking, partnership, or account? Drop a note below.</p>
 
-                    <form id="contactForm" class="contact-form">
+                    <form id="contactForm" class="contact-form" novalidate>
                         <div class="field-row">
                             <div class="field">
                                 <label for="fullName">Full name</label>
-                                <input type="text" id="fullName" name="fullName" placeholder="Your name">
+                                <input type="text" id="fullName" name="fullName" placeholder="Your name" required>
                                 <span class="error-msg" id="nameError"></span>
                             </div>
 
                             <div class="field">
                                 <label for="email">Email address</label>
-                                <input type="email" id="email" name="email" placeholder="you@example.com">
+                                <input type="email" id="email" name="email" placeholder="you@example.com" required>
                                 <span class="error-msg" id="emailError"></span>
                             </div>
                         </div>
@@ -56,23 +56,23 @@
                         <div class="field">
                             <label for="topic">Topic</label>
                             <select id="topic" name="topic">
-                                <option>Trails &amp; Routes</option>
-                                <option>GPS &amp; Mobile App</option>
-                                <option>Account &amp; Saved Trails</option>
-                                <option>Partnerships &amp; Press</option>
-                                <option>Other</option>
+                                <option value="Trails & Routes">Trails &amp; Routes</option>
+                                <option value="GPS & Mobile App">GPS &amp; Mobile App</option>
+                                <option value="Account & Saved Trails">Account &amp; Saved Trails</option>
+                                <option value="Partnerships & Press">Partnerships &amp; Press</option>
+                                <option value="Other">Other</option>
                             </select>
                         </div>
 
                         <div class="field">
                             <label for="message">Message</label>
-                            <textarea id="message" name="message" rows="5" placeholder="Tell us what you need help with..."></textarea>
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us what you need help with..." required></textarea>
                             <span class="error-msg" id="messageError"></span>
                         </div>
 
                         <button type="submit" class="submit-btn">Send Message</button>
 
-                        <div class="form-status" id="formStatus"></div>
+                        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
                     </form>
                 </div>
 
