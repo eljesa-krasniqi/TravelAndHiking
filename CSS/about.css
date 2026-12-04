@@ -168,40 +168,148 @@ body {
     max-width: 660px;
     margin: 0 auto;
 }
+
+
+
 .subnav {
     background-color: #111512;
     border-bottom: 2px solid #79e373;
 }
 
 .subnav-inner {
-    width: 1180px;
-    margin: 0px auto;
+    max-width: 1180px;
+    margin: 0 auto;
     padding: 14px 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
 }
 
 .subnav-inner a {
-    display: inline-block;
     text-decoration: none;
     color: #d1d5db;
     font-size: 14px;
     font-weight: bold;
-    margin-right: 28px;
+    transition: color 0.2s ease;
 }
 
 .subnav-inner a:hover {
     color: #79e373;
 }
 
+
+
+
+
+
+
 .section-inner {
-    width: 1180px;
-    margin: 0px auto;
+    max-width: 1180px;
+    margin: 0 auto;
 }
 
 .eyebrow {
+    display: block;
     font-size: 12px;
     font-weight: bold;
     letter-spacing: 2px;
     text-transform: uppercase;
     color: #1f7a3e;
     margin-bottom: 10px;
+}
+
+
+.about-mission {
+    padding: 80px 40px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.split-intro {
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    gap: 48px;
+    align-items: start;
+}
+
+.split-left h2 {
+    font-size: 34px;
+    line-height: 1.25;
+    color: #161817;
+}
+
+.split-right p {
+    font-size: 16px;
+    color: #374151;
+    margin-bottom: 18px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #79e373;
+    color: #0d2818;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.2s ease;
+}
+
+.btn-primary:hover {
+    background-color: #64d15e;
+}
+
+
+
+
+.about-facts {
+    padding: 80px 40px;
+    background-color: #f6f8f6;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.about-facts h2 {
+    font-size: 32px;
+    color: #161817;
+    margin-bottom: 32px;
+}
+
+.about-community h2 {
+    font-size: 32px;
+    color: #161817;
+    margin-bottom: 32px;
+}
+
+.about-history h2 {
+    font-size: 32px;
+    color: #161817;
+    margin-bottom: 32px;
+}
+
+.facts-grid {
+    overflow: hidden;
+}
+
+.fact-card {
+    float: left;
+    width: 23%;
+    margin-right: 2%;
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-top: 4px solid #79e373;
+    border-radius: 12px;
+    padding: 28px 24px;
+}
+
+.fact-number {
+    font-size: 36px;
+    font-weight: bold;
+    color: #0d2818;
+    margin-bottom: 8px;
+}
+
+.fact-label {
+    font-size: 14px;
+    color: #4b5563;
 }
