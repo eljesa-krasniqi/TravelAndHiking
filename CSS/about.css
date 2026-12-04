@@ -15,6 +15,8 @@ body {
 
 
 
+
+
 .menu {
     position: sticky;
     top: 0;
@@ -111,6 +113,11 @@ body {
 }
 
 
+
+
+
+
+
 .about-hero {
     position: relative;
     width: 100%;
@@ -171,6 +178,11 @@ body {
 
 
 
+
+
+
+
+
 .subnav {
     background-color: #111512;
     border-bottom: 2px solid #79e373;
@@ -203,6 +215,11 @@ body {
 
 
 
+
+
+
+
+
 .section-inner {
     max-width: 1180px;
     margin: 0 auto;
@@ -217,6 +234,12 @@ body {
     color: #1f7a3e;
     margin-bottom: 10px;
 }
+
+
+
+
+
+
 
 
 .about-mission {
@@ -263,6 +286,8 @@ body {
 
 
 
+
+
 .about-facts {
     padding: 80px 40px;
     background-color: #f6f8f6;
@@ -303,6 +328,11 @@ body {
     font-size: 14px;
     color: #4b5563;
 }
+
+
+
+
+
 
 
 .about-community {
