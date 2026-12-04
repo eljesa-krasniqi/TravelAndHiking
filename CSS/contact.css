@@ -197,3 +197,70 @@ body {
     background-color: #fcfbf8;
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
+
+.faq-item {
+    padding: 10px 0;
+    border-top: 1px solid #efece6;
+}
+
+.faq-item:first-of-type {
+    border-top: none;
+    padding-top: 0;
+}
+
+.faq-item h4 {
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.faq-item p {
+    font-size: 13px;
+    color: #5a5f5c;
+}
+
+.faq-item a {
+    color: #0d5826;
+}
+
+.site-footer {
+    background-color: #ffffff;
+    border-top: 1px solid #e2ddd3;
+    padding: 20px 24px;
+}
+
+.footer-inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    color: #5a5f5c;
+}
+
+.footer-links {
+    display: flex;
+    gap: 16px;
+}
+
+.footer-links a {
+    color: #4b504d;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media (max-width: 800px) {
+    .contact-grid,
+    .field-row {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-title {
+        font-size: 40px;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
