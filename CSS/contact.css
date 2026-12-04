@@ -198,69 +198,99 @@ body {
     transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.faq-item {
-    padding: 10px 0;
-    border-top: 1px solid #efece6;
-}
 
-.faq-item:first-of-type {
-    border-top: none;
-    padding-top: 0;
-}
 
-.faq-item h4 {
-    font-size: 14px;
-    margin-bottom: 4px;
-}
-
-.faq-item p {
-    font-size: 13px;
-    color: #5a5f5c;
-}
-
-.faq-item a {
-    color: #0d5826;
-}
-
-.site-footer {
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+    outline: none;
+    border-color: #2f8544;
     background-color: #ffffff;
-    border-top: 1px solid #e2ddd3;
-    padding: 20px 24px;
+    box-shadow: 0 0 0 3px rgba(47, 133, 68, 0.14);
 }
 
-.footer-inner {
-    max-width: 1120px;
-    margin: 0 auto;
+.field textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.error-msg {
+    font-size: 12px;
+    color: #c83232;
+    min-height: 16px;
+}
+
+.submit-btn {
+    align-self: flex-start;
+    background-color: #0d5826;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 13px 26px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.submit-btn:hover {
+    background-color: #09421c;
+    transform: translateY(-1px);
+}
+
+.form-status {
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.form-status.is-success {
+    padding: 12px 14px;
+    background-color: #e8f6ec;
+    color: #0d5826;
+    border: 1px solid #b5dfc1;
+}
+
+
+
+
+
+.info-column {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    font-size: 13px;
-    color: #5a5f5c;
+    flex-direction: column;
+    gap: 24px;
 }
 
-.footer-links {
+.info-card h3 {
+    font-size: 18px;
+    margin-bottom: 16px;
+    color: #111312;
+}
+
+.info-list {
+    list-style: none;
     display: flex;
-    gap: 16px;
+    flex-direction: column;
+    gap: 14px;
 }
 
-.footer-links a {
-    color: #4b504d;
-    text-decoration: none;
-    font-weight: bold;
+.info-list li {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #efece6;
 }
 
-@media (max-width: 800px) {
-    .contact-grid,
-    .field-row {
-        grid-template-columns: 1fr;
-    }
+.info-list li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
 
-    .contact-title {
-        font-size: 40px;
-    }
-
-    .footer-inner {
-        flex-direction: column;
-        gap: 10px;
-    }
+.info-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #777b78;
+    font-weight: 700;
 }
