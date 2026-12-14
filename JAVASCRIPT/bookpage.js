@@ -58,3 +58,30 @@ dateInput.addEventListener("change", function () {
         }
     }
 });
+bookingForm.addEventListener("submit", function (event) {
+    event.preventDefault();
+
+    const guestName = guestInput.value;
+    const trail = trailSelect.value;
+    const service = serviceSelect.value;
+    const people = peopleInput.value;
+    const chosenDate = dateInput.value;
+
+    if (guestName === "") {
+        return;
+    }
+
+    if (chosenDate === "") {
+        return;
+    }
+
+    const parts = chosenDate.split("-");
+    const niceDate = monthNames[parts[1]] + " " + Number(parts[2]);
+
+    const newBooking = {
+        date: niceDate,
+        guest: guestName,
+        route: trail,
+        type: service,
+        guests: people
+    };
