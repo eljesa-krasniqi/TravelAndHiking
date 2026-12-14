@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -8,7 +7,7 @@
 </head>
 <body>
 
-   <header class="h">
+    <header class="h">
         <nav class="menu" id="navbar">
             <a href="index.html" class="logo">
                 <img src="../imazhe/pasted-image-1796135430408 (1).png" alt="Edge logo">
@@ -18,6 +17,7 @@
             <div class="nav-right">
                 <div class="menu-links">
                     <a href="explore.html">Explore</a>
+                    <a href="#saved">Saved</a>
                     <a href="about.html">About Us</a>
                 </div>
 
@@ -48,7 +48,36 @@
         </div>
     </header>
 
-    <section class="about-community" id="community">
+    <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+        <div class="cookie-content">
+            <p class="cookie-text">
+                We use cookies to improve your experience.
+                <a href="#" class="cookie-link">Read our cookie policy</a>
+            </p>
+
+            <div class="cookie-actions">
+                <button type="button" class="cookie-btn cookie-customize" id="cookieCustomize">Customize</button>
+                <button type="button" class="cookie-btn cookie-essential" id="cookieEssential">Essential Only</button>
+                <button type="button" class="cookie-btn cookie-accept" id="cookieAccept">Accept All</button>
+            </div>
+        </div>
+    </div>
+
+    <section class="about-mission" id="mission">
+        <div class="section-inner split-intro">
+            <div class="split-left">
+                <span class="eyebrow">HOW WE TRAVEL</span>
+                <h2>Neighboring Routes &amp; Trips Beyond Our Core Expertise</h2>
+            </div>
+            <div class="split-right">
+                <p>We offer travel and route options both in neighboring countries—where we know the trails, terrain, and transfers best—and in farther destinations outside our main area of expertise.</p>
+                <p>For trips far beyond our primary regional experience, we want travelers to know upfront that our hands-on local familiarity is more limited, so we focus on clear planning, transparent expectations, and helping you get oriented before you go.</p>
+                <a href="explore.html" class="btn-primary">Explore Destinations</a>
+            </div>
+        </div>
+    </section>
+
+   <section class="about-community" id="community">
         <div class="section-inner">
             <span class="eyebrow">OUR PEOPLE</span>
             <h2>Who Makes Edge Possible</h2>
@@ -88,6 +117,7 @@
             </div>
         </div>
     </section>
+
      <section class="shenime" id="shenimet">
         <div class="kolona-majtas">
             <div class="titulli">
@@ -100,9 +130,12 @@
                 <p>Throughout both the winter ski season and</p>
                 <p>the summer months.</p>
             </div>
+            <!-- <div class="btn-container">
+                <a href="book.html" class="btn-book">Book Now</a>
+            </div> -->
         </div>
 
-     <div class="history" id="historyy">
+        <div class="history" id="historyy">
             <p>Shared services from Geneva Airport are a core offering, providing strong value with 
                 departures aligned to peak flight times. <a href="">Popular routes</a> include Morzine, Val Thorens, 
                 Tignes, Chamonix, Les Gets, Avoriaz and Meribel, with expanded coverage now
@@ -112,64 +145,171 @@
 
             <p>Our unique Customer portal allows you the ability to manage and amend your <a href="">reservation</a> for any changes that may occur.</p>
         </div>
-     </section>
+    </section>
 
-
-        <section class="world-section">
-        <div class="world-content">
-            <div class="world-left">
-                <h2>AROUND THE WORLD</h2>
-                <span class="explore-label">EXPLORE</span>
-                <div class="location-cards">
-                    <a href="destination.html?place=indonesia" class="card">
-                        <div class="card-img">
-                            <img src="../imazhe/pasted-image-1793885806099.png" alt="Indonesia">
-                        </div>
-                        <span class="card-title">INDONESIA</span>
-                        <span class="arrow">&#9658;</span>
-                    </a>
-
-                    <a href="destination.html?place=egypt" class="card">
-                        <div class="card-img">
-                            <img src="../imazhe/pasted-image-1793886018114.png" alt="Egypt">
-                        </div>
-                        <span class="card-title">EGYPT</span>
-                        <span class="arrow">&#9658;</span>
-                    </a>
-
-                    <a href="destination.html?place=peru" class="card">
-                        <div class="card-img">
-                            <img src="../imazhe/pasted-image-1793886068676.png" alt="Peru">
-                        </div>
-                        <span class="card-title">PERU</span>
-                        <span class="arrow">&#9658;</span>
-                    </a>
+    <section class="local" id="saved">
+        <div class="local-wrap">
+            <div class="local-header">
+                <div>
+                    <span class="local-tag">BALKAN &amp; NEIGHBORING TRAILS</span>
+                    <h2 class="local-headings">Explore Neighboring Destinations</h2>
                 </div>
-                <div class="more-btn-container">
-                    <a href="#" class="btn-more">MORE LOCATIONS</a>
-                </div>
+                <a href="explore.html" class="local-all">View All Trails &rarr;</a>
             </div>
 
-            <div class="world-right">
-                <img src="../imazhe/pasted-image-1793882674961.png" alt="World Map" class="map-image">
+            <div class="cards">
+                <div class="trail-card">
+                    <div class="trail-img">
+                        <img src="../imazhe/paul-on-matka-canyon-trail.jpg" alt="Kosovo Trail">
+                        <button type="button" class="save-btn" aria-label="Save Kosovo">&#9825;</button>
+                        <span class="trail-badge">Moderate</span>
+                    </div>
+                    <div class="trail-info">
+                        <h3><a href="kosovo.html">Kosovo</a></h3>
+                        <p class="trail-sub">Rugova Canyons &amp; Sharr Peaks</p>
+                        <div class="rating">
+                            <span class="stars">&#9733; 4.3</span>
+                            <span class="dot">&middot;</span>
+                            <span class="distance">10 km</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trail-card">
+                    <div class="trail-img">
+                        <img src="../imazhe/Mount-Korab_highest-mountain-Albania_source-wikipedia.jpg" alt="Albania Trail">
+                        <button type="button" class="save-btn" aria-label="Save Albania">&#9825;</button>
+                        <span class="trail-badge">Challenging</span>
+                    </div>
+                    <div class="trail-info">
+                        <h3><a href="albania.html">Albania</a></h3>
+                        <p class="trail-sub">Mount Korab &amp; Valbona Pass</p>
+                        <div class="rating">
+                            <span class="stars">&#9733; 4.7</span>
+                            <span class="dot">&middot;</span>
+                            <span class="distance">22 km</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trail-card">
+                    <div class="trail-img">
+                        <img src="../imazhe/Prizren_Fortress_(2021).jpg" alt="Montenegro Trail">
+                        <button type="button" class="save-btn" aria-label="Save Montenegro">&#9825;</button>
+                        <span class="trail-badge">Easy</span>
+                    </div>
+                    <div class="trail-info">
+                        <h3><a href="montenegro.html">Montenegro</a></h3>
+                        <p class="trail-sub">Durmitor &amp; Prokletije Ridges</p>
+                        <div class="rating">
+                            <span class="stars">&#9733; 4.6</span>
+                            <span class="dot">&middot;</span>
+                            <span class="distance">31 km</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="trail-card">
+                    <div class="trail-img">
+                        <img src="../imazhe/R.jpeg" alt="Greece Trail">
+                        <button type="button" class="save-btn" aria-label="Save Greece">&#9825;</button>
+                        <span class="trail-badge">Extreme</span>
+                    </div>
+                    <div class="trail-info">
+                        <h3><a href="greece.html">Greece</a></h3>
+                        <p class="trail-sub">Mount Olympus &amp; Pindus Trails</p>
+                        <div class="rating">
+                            <span class="stars">&#9733; 4.4</span>
+                            <span class="dot">&middot;</span>
+                            <span class="distance">28 km</span>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div>
-    </section> 
-
-    <section class="Through-Years">
-        <div class="years-title">
-            <h1 class="years-title1">THROUGH THE YEARS</h1>
-            <p class="years-titleP">Explore decades of exciting discoveries, new technologies in the field,
-            and stunning images in the Hiking magazine archive.</p>
-        </div>
-
-        <div class="archive-cards">
-            <a href="#" class="archive-btn">EXPLORE THE ARCHIVE</a>
-            <a href="#" class="archive-btn">GET THE MAGAZINE</a>
         </div>
     </section>
 
-        <section class="gps" id="app">
+    <section class="Through-Years">
+        <div class="years-wrap">
+            <div class="years-top">
+                <span class="years-tag">EDGE STORY</span>
+                <h2 class="years-title1">THROUGH THE YEARS</h2>
+                <p class="years-titleP">
+                    Explore our journey across Balkan ridges and mountain trails—from early route notes and local transfer partnerships to offline GPS guides for every hiker.
+                </p>
+
+                <div class="archive-cards">
+                    <a href="about.html" class="archive-btn">KNOW MORE ABOUT US &rarr;</a>
+                    <a href="contact.html" class="archive-btn-secondary">GET IN TOUCH</a>
+                </div>
+            </div>
+
+            <div class="years-highlights">
+                <div class="years-box">
+                    <span class="years-num">2022-2026</span>
+                    <h3>Growing Trail Network</h3>
+                    <p>Documenting routes across Kosovo, Albania, North Macedonia, Montenegro, Greece, and beyond.</p>
+                </div>
+
+                <div class="years-box">
+                    <span class="years-num">GPS &amp; Transfers</span>
+                    <h3>Built for Real Trips</h3>
+                    <p>Combining clear trail details, offline navigation, and simple trip &amp; transfer booking.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    
+
+   
+    <!-- <section class="world-section">
+        <div class="world-wrap">
+            <div class="world-top">
+                <span class="world-tag">WORLDWIDE</span>
+                <h2>Egypt, Peru &amp; Indonesia</h2>
+                <p>Three iconic destinations for mountain treks, desert trails, and unforgettable views.</p>
+            </div>
+
+            <div class="world-cards">
+                <a href="destination.html?place=egypt" class="world-card">
+                    <img src="../imazhe/pasted-image-1793886018114.png" alt="Egypt">
+                    <div class="world-card-body">
+                        <span class="world-region">NORTH AFRICA</span>
+                        <h3>Egypt</h3>
+                        <p>Ancient landmarks, desert canyons, and dramatic mountain routes.</p>
+                        <span class="world-link">Explore Egypt &rarr;</span>
+                    </div>
+                </a>
+
+                <a href="destination.html?place=peru" class="world-card">
+                    <img src="../imazhe/pasted-image-1793886068676.png" alt="Peru">
+                    <div class="world-card-body">
+                        <span class="world-region">SOUTH AMERICA</span>
+                        <h3>Peru</h3>
+                        <p>High Andes peaks, stone valleys, and classic trekking trails.</p>
+                        <span class="world-link">Explore Peru &rarr;</span>
+                    </div>
+                </a>
+
+                <a href="destination.html?place=indonesia" class="world-card">
+                    <img src="../imazhe/pasted-image-1793885806099.png" alt="Indonesia">
+                    <div class="world-card-body">
+                        <span class="world-region">SOUTHEAST ASIA</span>
+                        <h3>Indonesia</h3>
+                        <p>Volcanic ridges, tropical forests, and adventurous island hikes.</p>
+                        <span class="world-link">Explore Indonesia &rarr;</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section> -->
+
+
+    
+
+    <!-- <section class="gps" id="app">
         <div class="gps-container">
             <div class="gps-left">
                 <div class="text">
@@ -195,7 +335,6 @@
                     </div>
                 </div>
             </div>
-            
 
             <div class="gps-right">
                 <div class="phone-frame">
@@ -213,8 +352,9 @@
                 </div>
             </div>
         </div>
-    </section>
-    <section class="adventure">
+    </section> -->
+
+    <!-- <section class="adventure">
         <div class="adventure-container">
             <h2 class="adventure-heading">Adventure anywhere</h2>
 
@@ -320,7 +460,58 @@
                 </div>
             </div>
         </div>
-    </section> 
+    </section> -->
+
+    <footer class="site-footer">
+        <div class="footer-wrap">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <img src="../imazhe/pasted-image-1796135430408 (1).png" alt="Edge logo">
+                        <span>Edge</span>
+                    </a>
+                    <p>Curated mountain trails, offline GPS guides, and reliable transfers across neighboring routes and beyond.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="explore.html">Explore</a></li>
+                        <li><a href="index.html#saved">Saved Trails</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Destinations</h4>
+                    <ul>
+                        <li><a href="kosovo.html">Kosovo</a></li>
+                        <li><a href="albania.html">Albania</a></li>
+                        <li><a href="montenegro.html">Montenegro</a></li>
+                        <li><a href="greece.html">Greece</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Plan &amp; Support</h4>
+                    <ul>
+                        <li><a href="book.html">Book a Trip</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="login.html">Log In</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Edge. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+        </div>
+    </footer>
 
     <script src="../JavaScript/front.js" defer></script>
 </body>
