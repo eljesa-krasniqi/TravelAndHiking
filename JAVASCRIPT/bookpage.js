@@ -1,3 +1,13 @@
+const destParam = new URLSearchParams(window.location.search).get("dest");
+if (destParam && trailSelect) {
+    for (let i = 0; i < trailSelect.options.length; i++) {
+        if (trailSelect.options[i].value.toLowerCase() === destParam.toLowerCase()) {
+            trailSelect.selectedIndex = i;
+            break;
+        }
+    }
+}
+
 const calendarGrid = document.getElementById("calendar-grid");
 const dateInput = document.getElementById("date");
 const bookingForm = document.getElementById("booking-form");
@@ -117,4 +127,5 @@ bookingForm.addEventListener("submit", function (event) {
 
     guestInput.value = "";
 });
+
 

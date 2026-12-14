@@ -165,9 +165,9 @@ document.getElementById("splitHeading").textContent = current.splitHeading;
 document.getElementById("splitImg").src = current.splitImg;
 document.getElementById("splitImg").alt = current.heroTitle;
 
-const bookBtn = document.getElementById("bookBtn");
+const formattedPlace = placeKey.charAt(0).toUpperCase() + placeKey.slice(1).toLowerCase();
 bookBtn.textContent = current.ctaText;
-bookBtn.href = `book.html?destination=${encodeURIComponent(placeKey)}`;
+bookBtn.href = `bookpage.html?dest=${encodeURIComponent(formattedPlace)}`;
 
 const list = document.getElementById("highlightsList");
 list.innerHTML = current.highlights
@@ -208,3 +208,4 @@ if (nextReviewBtn) {
 }
 
 renderReview();
+
