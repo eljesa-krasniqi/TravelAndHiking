@@ -326,48 +326,31 @@ body {
     font-weight: 800;
     font-size: 42px;
     line-height: 1.15;
-    color: rgb(13, 88, 38);
+    color: #0d5826;
     margin-bottom: 20px;
-}
-
-.titulli p {
-    margin: 0;
 }
 
 .titulli2 {
     font-weight: bold;
     color: #000000;
     font-size: 15px;
-    line-height: 1.4;
-    margin-bottom: 35px;
+    line-height: 1.55;
 }
 
-.btn-book {
-    display: inline-block;
-    background-color: #f52d61;
-    color: white;
-    text-decoration: none;
-    padding: 14px 32px;
-    border-radius: 8px;
-    font-weight: bold;
-    font-size: 16px;
-    transition: background-color 0.2s ease;
-}
-
-.btn-book:hover {
-    background-color: #d8204f;
+.titulli2 p {
+    margin-bottom: 12px;
 }
 
 .history {
     flex: 1.2;
     color: #222222;
     font-size: 16px;
-    line-height: 1.6;
+    line-height: 1.65;
     padding-top: 10px;
 }
 
 .history p {
-    margin-bottom: 24px;
+    margin-bottom: 20px;
 }
 
 .history a {
@@ -376,7 +359,15 @@ body {
 }
 
 .history a:hover {
-    color: #009be3;
+    color: #15803d;
+}
+
+@media (max-width: 900px) {
+    .shenime {
+        flex-direction: column;
+        gap: 32px;
+        padding: 64px 24px;
+    }
 }
 
 /* RREGULLIMET TE SEKSIONI I RI (WORLD SECTION) */
