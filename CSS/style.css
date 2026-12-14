@@ -72,7 +72,7 @@ body {
     color: #ffffff;
     font-size: 15px;
     font-weight: bold;
-    transition: color 0.2s ease, opacity 0.2s ease;
+    transition:  color 0.2s ease;
 }
 
 .menu-links a:hover {
@@ -187,6 +187,10 @@ body {
 }
 
 @media (max-width: 768px) {
+    .menu {
+        padding: 0 20px;
+    }
+
     .imazhi-tekst {
         left: 24px;
         right: 24px;
@@ -210,6 +214,7 @@ body {
     z-index: 9999;
     box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.45);
 }
+
 
 .cookie-content {
     max-width: 1320px;
