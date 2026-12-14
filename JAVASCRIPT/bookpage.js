@@ -85,3 +85,16 @@ bookingForm.addEventListener("submit", function (event) {
         type: service,
         guests: people
     };
+    for (let i = 0; i < extraRows.length; i++) {
+        if (extraRows[i].classList.contains("hidden-item")) {
+            const cells = extraRows[i].getElementsByTagName("td");
+            cells[0].textContent = newBooking.date;
+            cells[1].textContent = newBooking.guest;
+            cells[2].textContent = newBooking.route;
+            cells[3].textContent = newBooking.type;
+            cells[4].textContent = newBooking.guests;
+            extraRows[i].classList.remove("hidden-item");
+            break;
+        }
+    }
+
