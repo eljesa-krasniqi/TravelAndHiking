@@ -97,4 +97,24 @@ bookingForm.addEventListener("submit", function (event) {
             break;
         }
     }
+    for (let i = 0; i < dayButtons.length; i++) {
+        const buttonDate = dayButtons[i].getAttribute("data-date");
+
+        if (buttonDate === chosenDate) {
+            dayButtons[i].classList.remove("is-selected");
+            dayButtons[i].classList.add("is-booked");
+        }
+    }
+
+    for (let i = 0; i < extraNotifs.length; i++) {
+        if (extraNotifs[i].classList.contains("hidden-item")) {
+            const msg = extraNotifs[i].getElementsByTagName("p")[0];
+            msg.textContent = newBooking.guest + " booked " + newBooking.route + " (" + newBooking.date + ").";
+            extraNotifs[i].classList.remove("hidden-item");
+            break;
+        }
+    }
+
+    guestInput.value = "";
+});
 
