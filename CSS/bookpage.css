@@ -80,6 +80,75 @@ body {
     padding-top: 16px;
     border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
+.main-area {
+    flex: 1;
+    min-width: 0;
+    padding: 20px 24px 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.topbar {
+    background-color: #0c120e;
+    color: #ffffff;
+    padding: 14px 22px;
+    border-radius: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.welcome h1 {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.welcome span {
+    font-size: 12px;
+    color: #9ca3af;
+}
+
+.content-grid {
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 20px;
+    align-items: start;
+}
+
+.center-col {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+}
+
+.panel {
+    background-color: #ffffff;
+    border-radius: 14px;
+    padding: 20px;
+    border: 1px solid #dfe5e1;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.03);
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.panel-header h2 {
+    font-size: 17px;
+    color: #161817;
+}
+
+.date-label {
+    font-size: 12px;
+    color: #6b7280;
+    font-weight: bold;
+}
 
 .table-wrap {
     overflow-x: auto;
