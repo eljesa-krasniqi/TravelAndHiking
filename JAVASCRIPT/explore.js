@@ -81,15 +81,16 @@ let stories = {
             "Sundi Reince commented on MCSO’s post, writing: “Brian is my ex husband and still a good friend. We were lucky to have that. His boys and I are so sad, we were always hoping he would be found maybe injured but alive. Even though that didn’t happen it was really comforting to know all the hard work you did for those days to find him. We are very grateful to you. This is heartbreaking, but just wanted to say we truly appreciate all you do. Thank you.”"
         ]
     },
-    sounds: {
-        tag: "MUSIC OF TIMES",
-        title: "Whimsical Sounds from the Mountains",
-        date: "25/11/2026",
+   mtWhitney: {
+        tag: "RESCUE & SAFETY",
+        title: "Body Recovered From Mt. Whitney After Climber Missed Check out",
+        date: "10/27/2026",
         paragraphs: [
-            "Early morning in the high peaks brings a distinct acoustic stillness broken only by wind through pine needles and rushing meltwater.",
-            "Recording those natural sounds alongside local melodies preserves how people experience the landscape across seasons."
+            "A motel reported a guest missing after the person failed to check out. Search-and-rescue crews located the person’s body on Mount Whitney.",
+            "Once the missed check-out raised concern, local authorities and search-and-rescue teams coordinated efforts to trace the climber’s last known route and high-altitude movement.",
+            "Mount Whitney’s steep elevation, exposed ridges, and unpredictable alpine conditions make late-season ascents and descents especially demanding, underscoring the importance of clear itinerary plans and regular check-ins."
         ]
-    }
+    },
 };
 
 let modal = document.getElementById("story-modal");
