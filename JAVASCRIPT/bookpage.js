@@ -24,3 +24,24 @@ const monthNames = {
     "11": "Nov",
     "12": "Dec"
 };
+
+for (let i = 0; i < dayButtons.length; i++) {
+    dayButtons[i].addEventListener("click", function () {
+        const clickedDate = this.getAttribute("data-date");
+
+        if (this.disabled) {
+            return;
+        }
+
+        if (!clickedDate) {
+            return;
+        }
+
+        for (let j = 0; j < dayButtons.length; j++) {
+            dayButtons[j].classList.remove("is-selected");
+        }
+
+        this.classList.add("is-selected");
+        dateInput.value = clickedDate;
+    });
+}
