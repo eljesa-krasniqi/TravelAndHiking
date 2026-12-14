@@ -126,3 +126,48 @@ body {
     font-weight: bold;
     color: #0d2818;
 }
+.table-wrap {
+    overflow-x: auto;
+}
+
+.bookings-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.bookings-table th {
+    background-color: #0c120e;
+    color: #ffffff;
+    text-align: left;
+    padding: 11px 12px;
+    font-weight: bold;
+}
+
+.bookings-table th:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+.bookings-table th:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+.bookings-table td {
+    padding: 12px;
+    border-bottom: 1px solid #edf0ee;
+    color: #1f2937;
+}
+
+.bookings-table tbody tr:nth-child(even) {
+    background-color: #f4fbf4;
+}
+
+.status-select {
+    padding: 5px 8px;
+    border-radius: 6px;
+    border: 1px solid #cbd5d0;
+    background-color: #ffffff;
+    font-size: 12px;
+    font-weight: bold;
+    color: #0d2818;
+}
