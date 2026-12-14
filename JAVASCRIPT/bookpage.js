@@ -45,3 +45,16 @@ for (let i = 0; i < dayButtons.length; i++) {
         dateInput.value = clickedDate;
     });
 }
+
+dateInput.addEventListener("change", function () {
+    const chosenDate = dateInput.value;
+
+    for (let i = 0; i < dayButtons.length; i++) {
+        const buttonDate = dayButtons[i].getAttribute("data-date");
+        dayButtons[i].classList.remove("is-selected");
+
+        if (buttonDate === chosenDate) {
+            dayButtons[i].classList.add("is-selected");
+        }
+    }
+});
