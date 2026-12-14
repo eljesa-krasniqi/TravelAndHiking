@@ -205,6 +205,9 @@ body {
 
 
 /*PAGE*/
+.cookie-banner.is-hidden {
+    display: none;
+}
 .cookie-banner {
     position: fixed;
     bottom: 0;
