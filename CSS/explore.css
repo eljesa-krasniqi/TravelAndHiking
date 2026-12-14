@@ -1098,3 +1098,143 @@ body {
     border-radius: 20px;
 }
 
+
+
+
+.why-alpine {
+    background-color: #ffffff;
+    padding: 72px 24px;
+    text-align: center;
+}
+
+.why-alpine-inner {
+    max-width: 780px;
+    margin: 0 auto;
+}
+
+.why-alpine h2 {
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    color: #0099cc;
+    margin-bottom: 28px;
+}
+
+.why-alpine p {
+    font-size: 19px;
+    line-height: 1.5;
+    color: #14171a;
+    margin-bottom: 22px;
+}
+
+.why-alpine p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+    .why-alpine {
+        padding: 52px 18px;
+    }
+
+    .why-alpine h2 {
+        font-size: 30px;
+    }
+
+    .why-alpine p {
+        font-size: 16px;
+    }
+}
+
+.features-showcase {
+    background-color: #ffffff;
+    padding: 72px 40px;
+}
+
+.features-container {
+    max-width: 1240px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 340px 1fr;
+    gap: 48px;
+    align-items: stretch;
+}
+
+.features-media {
+    width: 100%;
+    height: 100%;
+    min-height: 460px;
+    border-radius: 16px;
+    overflow: hidden;
+    background-color: #eef2f6;
+}
+
+.features-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 36px 40px;
+    align-content: center;
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.feature-icon {
+    font-size: 26px;
+    line-height: 1;
+    color: #0099cc;
+    margin-bottom: 12px;
+}
+
+.feature-item h3 {
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 0.4px;
+    color: #14171a;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.feature-item p {
+    font-size: 14px;
+    line-height: 1.55;
+    color: #374151;
+}
+
+@media (max-width: 960px) {
+    .features-container {
+        grid-template-columns: 1fr;
+        gap: 36px;
+    }
+
+    .features-media {
+        max-width: 420px;
+        min-height: 320px;
+        margin: 0 auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .features-showcase {
+        padding: 52px 20px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+}
+
+
+
+
+
