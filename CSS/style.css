@@ -202,7 +202,9 @@ body {
     }
 }
 
-/* Cookie Banner */
+
+
+/*PAGE*/
 .cookie-banner {
     position: fixed;
     bottom: 0;
@@ -213,6 +215,10 @@ body {
     padding: 16px 32px;
     z-index: 9999;
     box-shadow: 0 -6px 24px rgba(0, 0, 0, 0.45);
+}
+
+.cookie-banner.is-hidden {
+    display: none;
 }
 
 .cookie-content {
@@ -284,10 +290,6 @@ body {
 .cookie-accept:hover {
     background-color: #389e51;
     border-color: #389e51;
-}
-
-.cookie-banner.is-hidden {
-    display: none;
 }
 
 @media (max-width: 768px) {
