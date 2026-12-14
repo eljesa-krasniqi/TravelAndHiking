@@ -1,0 +1,128 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eef1ef;
+    color: #161817;
+    line-height: 1.5;
+}
+
+.hidden-item {
+    display: none;
+}
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    flex-shrink: 0;
+    background: linear-gradient(180deg, #090b09 0%, #0d1a12 100%);
+    color: #ffffff;
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    border-right: 1px solid rgba(121, 227, 115, 0.14);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: bold;
+    padding: 4px 10px 24px;
+}
+
+.brand img {
+    width: 34px;
+    height: 34px;
+    object-fit: contain;
+}
+
+.side-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    flex: 1;
+}
+
+.side-link {
+    text-decoration: none;
+    color: #cbd5d0;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 11px 14px;
+    border-radius: 10px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.side-link:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #ffffff;
+}
+
+.side-link.active {
+    background-color: #79e373;
+    color: #090b09;
+}
+
+.side-footer {
+    padding-top: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+.bookings-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+.bookings-table th {
+    background-color: #0c120e;
+    color: #ffffff;
+    text-align: left;
+    padding: 11px 12px;
+    font-weight: bold;
+}
+
+.bookings-table th:first-child {
+    border-radius: 8px 0 0 8px;
+}
+
+.bookings-table th:last-child {
+    border-radius: 0 8px 8px 0;
+}
+
+.bookings-table td {
+    padding: 12px;
+    border-bottom: 1px solid #edf0ee;
+    color: #1f2937;
+}
+
+.bookings-table tbody tr:nth-child(even) {
+    background-color: #f4fbf4;
+}
+
+.status-select {
+    padding: 5px 8px;
+    border-radius: 6px;
+    border: 1px solid #cbd5d0;
+    background-color: #ffffff;
+    font-size: 12px;
+    font-weight: bold;
+    color: #0d2818;
+}
