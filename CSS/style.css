@@ -615,56 +615,147 @@ body {
     max-width: 750px;
     height: auto;
     object-fit: contain;
-}
+} */
 
 .Through-Years {
-    background-color: white;
-    padding: 80px 100px;
-    width: 100%;
+    background-color: #090b09;
+    color: #ffffff;
+    padding: 80px 40px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.years-title {
-    color: black;
-    margin-bottom: 40px;
+.years-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.years-tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #79e373;
+    margin-bottom: 10px;
 }
 
 .years-title1 {
-    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
-    font-size: 70px;
+    font-size: 42px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    line-height: 1.1;
+    color: #ffffff;
+    margin-bottom: 14px;
 }
 
 .years-titleP {
-    font-size: 20px;
-    font-family: 'Times New Roman', Times, serif;
-    margin-top: 30px;
+    font-size: 15px;
+    color: #b8c2bc;
+    line-height: 1.6;
+    margin-bottom: 24px;
+    max-width: 560px;
 }
 
 .archive-cards {
     display: flex;
-    flex-direction: column;
-    align-items: flex-start;
+    flex-wrap: wrap;
     gap: 14px;
 }
 
 .archive-btn {
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-    width: 300px;
-    padding: 15px 24px;
-    background-color: #2dc42d;
-    color: #ffffff;
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #79e373;
+    color: #090b09;
     text-decoration: none;
     font-size: 13px;
-    font-weight: 700;
-    letter-spacing: 0.6px;
-    border-radius: 4px;
-    transition: background-color 0.2s ease;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    border-radius: 999px;
+    transition: background-color 0.2s ease, transform 0.15s ease;
 }
 
 .archive-btn:hover {
-    background-color: #25ebeb;
-} */
+    background-color: #64d15e;
+    transform: translateY(-1px);
+}
+
+.archive-btn-secondary {
+    display: inline-block;
+    padding: 12px 22px;
+    background-color: transparent;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.archive-btn-secondary:hover {
+    border-color: #79e373;
+    color: #79e373;
+}
+
+.years-highlights {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.years-box {
+    background-color: #121613;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 14px;
+    padding: 20px 22px;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.years-box:hover {
+    transform: translateY(-3px);
+    border-color: #79e373;
+}
+
+.years-num {
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    color: #79e373;
+    margin-bottom: 6px;
+}
+
+.years-box h3 {
+    font-size: 18px;
+    color: #ffffff;
+    margin-bottom: 6px;
+}
+
+.years-box p {
+    font-size: 13px;
+    color: #a3ada6;
+    line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+    .years-wrap {
+        grid-template-columns: 1fr;
+    }
+
+    .Through-Years {
+        padding: 64px 20px;
+    }
+
+    .years-title1 {
+        font-size: 32px;
+    }
+}
 
 /*---------------------------------------------------- */
 /* PER LOCAL PRISITINA ETC ETC ETC */
