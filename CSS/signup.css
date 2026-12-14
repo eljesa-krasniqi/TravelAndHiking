@@ -38,12 +38,18 @@ body {
 
 .form-side {
     position: relative;
-    padding: 40px 48px;
+    padding: 56px 48px 40px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     background: #ffffff;
     z-index: 2;
+}
+
+.btn-primary:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
 }
 
 .back-link {
