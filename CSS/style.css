@@ -308,6 +308,61 @@ body {
     }
 }
 
+.section-inner {
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 20px;
+}
+
+.eyebrow {
+display: block;
+font-size: 12px;
+font-weight: bold;
+color: green;
+margin-bottom: 8px;
+}
+
+.about-mission {
+background: white;
+padding: 60px 0;
+}
+
+.split-intro {
+display: flex;
+gap: 30px;
+}
+
+.split-left {
+flex: 1;
+}
+
+.split-left h2 {
+font-size: 32px;
+color: black;
+}
+
+.split-right {
+flex: 1;
+}
+
+.split-right p {
+font-size: 15px;
+color: #333;
+margin-bottom: 14px;
+}
+
+.btn-primary {
+display: inline-block;
+padding: 10px 20px;
+background-color: #79e373;
+color: black;
+text-decoration: none;
+font-weight: bold;
+border-radius: 6px;
+}
+
+
+
 .shenime {
     display: flex;
     justify-content: space-between;
@@ -1088,3 +1143,5 @@ body {
         grid-template-columns: 1fr;
     }
 } */
+
+
