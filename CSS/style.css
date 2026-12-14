@@ -6,7 +6,10 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
+    color: #141c14;
+    background-color: #ffffff;
 }
+
 
 .h {
     position: relative;
@@ -70,7 +73,7 @@ body {
     color: #ffffff;
     font-size: 15px;
     font-weight: bold;
-    transition: color 0.2s ease, opacity 0.2s ease;
+    transition: color 0.2s ease;
 }
 
 .menu-links a:hover {
@@ -105,13 +108,13 @@ body {
     border-radius: 25px;
     font-weight: bold;
     font-size: 14px;
-    color: white;
+    color: #ffffff;
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .btn-login:hover {
     background-color: azure;
-    color: black;
+    color: #000000;
 }
 
 .imazhi {
@@ -139,10 +142,10 @@ body {
 }
 
 .imazhi-tekst {
-    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     position: absolute;
     left: 80px;
-    color: white;
+    color: #ffffff;
     text-align: left;
     z-index: 2;
     max-width: 740px;
@@ -170,7 +173,6 @@ body {
     line-height: 1.55;
     color: rgba(255, 255, 255, 0.9);
     margin-bottom: 28px;
-    padding: 0;
 }
 
 .hero-stats {
@@ -185,6 +187,10 @@ body {
 }
 
 @media (max-width: 768px) {
+    .menu {
+        padding: 0 20px;
+    }
+
     .imazhi-tekst {
         left: 24px;
         right: 24px;
